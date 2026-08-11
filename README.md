@@ -30,7 +30,7 @@
 
 ## 访问地址
 
-- **官网主页**：`https://ningyun.icu`
+- **官网主页**：`https://www.ningyun.sd.cn`
 - **名片导航页**：`https://card.ningyun.sd.cn`（选择您的技术支持）
 
 ---
