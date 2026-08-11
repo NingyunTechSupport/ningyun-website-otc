@@ -275,7 +275,7 @@
     .footer a { color: #fff; text-decoration: underline; }
     .footer a:hover { color: var(--color-primary-light); }
 
-    /* ============ 弹窗 ============ */
+    /* ============ 弹窗通用样式 ============ */
     .modal-overlay {
       position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.6); z-index: 10000;
       display: flex; align-items: center; justify-content: center; padding: 20px;
@@ -284,44 +284,159 @@
     }
     .modal-overlay.active { opacity: 1; visibility: visible; }
     .modal-content {
-      background: var(--color-surface); border-radius: var(--radius-lg); max-width: 320px; width: 100%; padding: 30px 20px 20px;
+      background: var(--color-surface); border-radius: var(--radius-lg); max-width: 400px; width: 100%; padding: 30px 20px 20px;
       box-shadow: 0 20px 50px rgba(0,0,0,0.3); position: relative; text-align: center;
       border: 1px solid var(--color-border); transform: scale(0.9); transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+      overflow: hidden;
     }
     .modal-overlay.active .modal-content { transform: scale(1); }
     .modal-close {
       position: absolute; top: 12px; right: 16px; background: none; border: none; font-size: 24px; line-height: 1; cursor: pointer;
-      color: var(--color-text-secondary); transition: color 0.2s; padding: 4px;
+      color: var(--color-text-secondary); transition: color 0.2s; padding: 4px; z-index: 10;
     }
     .modal-close:hover { color: var(--color-primary); }
-    .modal-title { font-weight: 600; font-size: 1.1rem; margin-bottom: 16px; color: var(--color-text); }
-    .qr-image {
-      width: 200px; height: 200px; object-fit: contain; border-radius: var(--radius-md); border: 1px solid var(--color-border);
-      background: #fff; padding: 8px; margin: 0 auto 12px; display: block;
-    }
-    .qr-placeholder {
-      width: 200px; height: 200px; border-radius: var(--radius-md); border: 1px dashed var(--color-border);
-      display: flex; align-items: center; justify-content: center; margin: 0 auto 12px; color: var(--color-text-muted);
-      font-size: 0.8rem; background: var(--color-surface-alt); flex-direction: column; gap: 0.5rem;
-    }
-    .modal-note { font-size: 0.85rem; color: var(--color-text-secondary); margin-top: 8px; }
 
-    /* ============ 响应式微调 ============ */
-    @media (max-width: 768px) {
-      .hero .container { flex-direction: column; text-align: center; }
-      .about-content { flex-direction: column; text-align: center; }
-      .service-card { flex: 0 1 280px; }
-      .about .btn-outline { margin: 0 auto; display: inline-block; }
-      .hero-buttons { justify-content: center; }
-      .modal-content { padding: 24px 16px 16px; }
-      .qr-image, .qr-placeholder { width: 160px; height: 160px; }
+    /* 滑动容器 */
+    .slider-wrapper {
+      position: relative;
+      width: 100%;
+      overflow: hidden;
+      touch-action: pan-y;
+    }
+    .slider-inner {
+      display: flex;
+      transition: transform 0.4s ease;
+      width: 200%;
+    }
+    .slider-slide {
+      width: 50%;
+      flex-shrink: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 0 10px;
+    }
+    .slider-img {
+      width: 200px;
+      height: 200px;
+      object-fit: contain;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--color-border);
+      background: #fff;
+      padding: 8px;
+      margin-bottom: 12px;
+    }
+    .slider-img.clickable {
+      cursor: pointer;
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+    .slider-img.clickable:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+    }
+    .slider-label {
+      font-size: 0.85rem;
+      color: var(--color-text-secondary);
+      margin-top: 8px;
+      font-weight: 500;
+    }
+    .click-hint {
+      font-size: 0.7rem;
+      color: var(--color-text-muted);
+      margin-top: 2px;
     }
 
-    @media print {
-      .navbar, .hero-bg, #particleCanvas { display: none; }
-      body { background: white; }
-      section { padding: 1rem 0; }
-      .service-card, .tech-tag { box-shadow: none; border: 1px solid #ccc; }
+    /* 滑动提示文字 */
+    .slide-tip {
+      font-size: 0.8rem;
+      color: var(--color-primary);
+      margin-top: 12px;
+      font-weight: 500;
+      animation: gentleBounce 2s ease-in-out infinite;
+    }
+    @keyframes gentleBounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-4px); }
+    }
+
+    /* 箭头按钮 */
+    .slider-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.9);
+      border: 1px solid var(--color-border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      color: var(--color-text);
+      font-size: 1.2rem;
+      transition: background var(--transition), color var(--transition);
+      z-index: 5;
+    }
+    .slider-arrow:hover {
+      background: var(--color-primary);
+      color: #fff;
+      border-color: var(--color-primary);
+    }
+    .slider-arrow-left { left: 5px; }
+    .slider-arrow-right { right: 5px; }
+
+    /* 圆点指示器 */
+    .slider-dots {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 16px;
+    }
+    .dot {
+      width: 10px; height: 10px;
+      border-radius: 50%;
+      background: var(--color-border);
+      cursor: pointer;
+      transition: background var(--transition);
+    }
+    .dot.active {
+      background: var(--color-primary);
+    }
+
+    /* ============ 全屏图片灯箱 ============ */
+    .lightbox-overlay {
+      position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+      background: rgba(0,0,0,0.9); z-index: 10001;
+      display: flex; align-items: center; justify-content: center;
+      padding: 20px;
+      opacity: 0; visibility: hidden; transition: opacity 0.3s;
+      cursor: pointer;
+    }
+    .lightbox-overlay.active { opacity: 1; visibility: visible; }
+    .lightbox-img {
+      max-width: 90%;
+      max-height: 90%;
+      object-fit: contain;
+      border-radius: var(--radius-md);
+      cursor: default;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+    }
+    .lightbox-close {
+      position: absolute; top: 20px; right: 30px;
+      background: rgba(255,255,255,0.15);
+      border: none; font-size: 32px; line-height: 1; cursor: pointer;
+      color: #fff; width: 44px; height: 44px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      transition: background var(--transition);
+      z-index: 5;
+    }
+    .lightbox-close:hover { background: rgba(255,255,255,0.3); }
+
+    /* 响应式微调 */
+    @media (max-width: 480px) {
+      .modal-content { padding: 24px 16px 16px; max-width: 320px; }
+      .slider-img { width: 160px; height: 160px; }
     }
   </style>
 </head>
@@ -495,20 +610,44 @@
     </div>
   </footer>
 
-  <!-- ========== 价格弹窗 ========== -->
+  <!-- ========== 价格弹窗（可滑动） ========== -->
   <div class="modal-overlay" id="priceModal" aria-hidden="true">
     <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
       <button class="modal-close" id="closeModalBtn" aria-label="关闭弹窗">&times;</button>
-      <div class="modal-title" id="modalTitle">扫码咨询价格</div>
-      <img class="qr-image" src="./enterprise-wechat-qr.jpg" alt="企业微信二维码" id="qrImage"
-           onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-      <div class="qr-placeholder" style="display:none;" aria-hidden="true">
-        <span>请将二维码图片命名为</span>
-        <span><strong>enterprise-wechat-qr.jpg</strong></span>
-        <span>放在同一目录下</span>
+      <div class="modal-title" id="modalTitle">咨询价格</div>
+      
+      <div class="slider-wrapper" id="sliderWrapper">
+        <div class="slider-inner" id="sliderInner">
+          <!-- 第一页：企业微信二维码 -->
+          <div class="slider-slide">
+            <img class="slider-img" src="./enterprise-wechat-qr.jpg" alt="企业微信二维码" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22200%22 height=%22200%22><rect fill=%22%23f1f5f9%22 width=%22200%22 height=%22200%22 rx=%2212%22/><text x=%22100%22 y=%22100%22 text-anchor=%22middle%22 dy=%22.35em%22 font-size=%2214%22 fill=%22%2364748b%22>企业微信二维码</text></svg>'">
+            <span class="slider-label">扫描添加企业微信</span>
+            <!-- 新增提示文字 -->
+            <div class="slide-tip">💡 点击向右箭头查看价格表~</div>
+          </div>
+          <!-- 第二页：价目表（可点击全屏查看） -->
+          <div class="slider-slide">
+            <img class="slider-img clickable" src="./price-list.jpg" alt="价目表" id="priceListImg" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22200%22 height=%22200%22><rect fill=%22%23f1f5f9%22 width=%22200%22 height=%22200%22 rx=%2212%22/><text x=%22100%22 y=%22100%22 text-anchor=%22middle%22 dy=%22.35em%22 font-size=%2214%22 fill=%22%2364748b%22>价目表图片</text></svg>'">
+            <span class="slider-label">服务价目表</span>
+            <span class="click-hint">（点击图片查看大图）</span>
+          </div>
+        </div>
+        <!-- 左右箭头 -->
+        <div class="slider-arrow slider-arrow-left" id="slideLeftBtn">&lt;</div>
+        <div class="slider-arrow slider-arrow-right" id="slideRightBtn">&gt;</div>
       </div>
-      <p class="modal-note">扫描二维码，添加企业微信咨询</p>
+      <!-- 圆点指示器 -->
+      <div class="slider-dots" id="sliderDots">
+        <span class="dot active" data-index="0"></span>
+        <span class="dot" data-index="1"></span>
+      </div>
     </div>
+  </div>
+
+  <!-- ========== 全屏图片灯箱 ========== -->
+  <div class="lightbox-overlay" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="关闭大图">&times;</button>
+    <img class="lightbox-img" id="lightboxImg" src="" alt="价目表大图">
   </div>
 
   <script>
@@ -619,16 +758,12 @@
         showSlide(currentSlide);
       }
 
-      // 自动播放每3秒
       let slideInterval = setInterval(nextSlide, 3000);
-
-      // 点击圆点切换
       dots.forEach(dot => {
         dot.addEventListener('click', function() {
           const index = parseInt(this.getAttribute('data-index'));
           currentSlide = index;
           showSlide(index);
-          // 重置自动播放
           clearInterval(slideInterval);
           slideInterval = setInterval(nextSlide, 3000);
         });
@@ -642,18 +777,92 @@
         navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => navLinks.classList.remove('active')));
       }
 
-      // ========== 价格弹窗 ==========
+      // ========== 价格弹窗（滑动功能） ==========
       const priceBtn = document.getElementById('priceBtn');
       const modal = document.getElementById('priceModal');
       const closeBtn = document.getElementById('closeModalBtn');
-      if (priceBtn && modal && closeBtn) {
-        const open = () => { modal.classList.add('active'); modal.setAttribute('aria-hidden', 'false'); closeBtn.focus(); };
-        const close = () => { modal.classList.remove('active'); modal.setAttribute('aria-hidden', 'true'); };
-        priceBtn.addEventListener('click', e => { e.preventDefault(); open(); });
-        closeBtn.addEventListener('click', close);
-        modal.addEventListener('click', e => { if(e.target === modal) close(); });
-        document.addEventListener('keydown', e => { if(e.key === 'Escape' && modal.classList.contains('active')) close(); });
+      const sliderInner = document.getElementById('sliderInner');
+      const sliderWrapper = document.getElementById('sliderWrapper');
+      const sliderDots = document.querySelectorAll('#sliderDots .dot');
+      const leftBtn = document.getElementById('slideLeftBtn');
+      const rightBtn = document.getElementById('slideRightBtn');
+      let currentPriceSlide = 0;
+      const totalPriceSlides = 2;
+
+      function goToPriceSlide(index) {
+        if (index < 0) index = 0;
+        if (index >= totalPriceSlides) index = totalPriceSlides - 1;
+        currentPriceSlide = index;
+        sliderInner.style.transform = `translateX(-${index * 50}%)`;
+        sliderDots.forEach((dot, i) => dot.classList.toggle('active', i === index));
       }
+
+      leftBtn.addEventListener('click', () => goToPriceSlide(currentPriceSlide - 1));
+      rightBtn.addEventListener('click', () => goToPriceSlide(currentPriceSlide + 1));
+      sliderDots.forEach(dot => {
+        dot.addEventListener('click', function() {
+          const idx = parseInt(this.getAttribute('data-index'));
+          goToPriceSlide(idx);
+        });
+      });
+
+      // 触摸滑动支持
+      let touchStartX = 0;
+      let touchEndX = 0;
+      sliderWrapper.addEventListener('touchstart', (e) => {
+        touchStartX = e.changedTouches[0].screenX;
+      }, { passive: true });
+      sliderWrapper.addEventListener('touchend', (e) => {
+        touchEndX = e.changedTouches[0].screenX;
+        handleSwipe();
+      });
+      function handleSwipe() {
+        const diff = touchStartX - touchEndX;
+        if (Math.abs(diff) > 50) {
+          if (diff > 0) goToPriceSlide(currentPriceSlide + 1);
+          else goToPriceSlide(currentPriceSlide - 1);
+        }
+      }
+
+      function openModal() {
+        modal.classList.add('active');
+        modal.setAttribute('aria-hidden', 'false');
+        goToPriceSlide(0);
+        closeBtn.focus();
+      }
+      function closeModal() {
+        modal.classList.remove('active');
+        modal.setAttribute('aria-hidden', 'true');
+      }
+      priceBtn.addEventListener('click', e => { e.preventDefault(); openModal(); });
+      closeBtn.addEventListener('click', closeModal);
+      modal.addEventListener('click', e => { if(e.target === modal) closeModal(); });
+      document.addEventListener('keydown', e => { if(e.key === 'Escape' && modal.classList.contains('active')) closeModal(); });
+
+      // ========== 全屏图片灯箱 ==========
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = document.getElementById('lightboxImg');
+      const lightboxClose = document.getElementById('lightboxClose');
+      const priceListImg = document.getElementById('priceListImg');
+
+      function openLightbox() {
+        lightboxImg.src = './price-list.jpg';
+        lightbox.classList.add('active');
+        lightbox.setAttribute('aria-hidden', 'false');
+      }
+      function closeLightbox() {
+        lightbox.classList.remove('active');
+        lightbox.setAttribute('aria-hidden', 'true');
+      }
+
+      priceListImg.addEventListener('click', openLightbox);
+      lightboxClose.addEventListener('click', closeLightbox);
+      lightbox.addEventListener('click', function(e) {
+        if (e.target === lightbox) closeLightbox();
+      });
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && lightbox.classList.contains('active')) closeLightbox();
+      });
     })();
   </script>
 </body>
