@@ -5,7 +5,7 @@
 
   **专注 Windows 系统定制、优化与软件部署**
 
-  [![Cloudflare Pages](https://img.shields.io/badge/部署-Cloudflare%20Pages-F38020?logo=cloudflare&logoColor=white)]((https://www.ningyun.sd.cn))
+  [![Cloudflare Pages](https://img.shields.io/badge/部署-Cloudflare%20Pages-F38020?logo=cloudflare&logoColor=white)](https://www.ningyun.sd.cn)
   [![GitHub](https://img.shields.io/badge/仓库-NingyunTechSupport-24292E?logo=github)](https://github.com/NingyunTechSupport)
 </div>
 
