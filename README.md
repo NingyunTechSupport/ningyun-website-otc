@@ -5,7 +5,7 @@
 
   **专注 Windows 系统定制、优化与软件部署**
 
-  [![Cloudflare Pages](https://img.shields.io/badge/部署-Cloudflare%20Pages-F38020?logo=cloudflare&logoColor=white)](https://ningyun.icu)
+  [![Cloudflare Pages](https://img.shields.io/badge/部署-Cloudflare%20Pages-F38020?logo=cloudflare&logoColor=white)]((https://www.ningyun.sd.cn))
   [![GitHub](https://img.shields.io/badge/仓库-NingyunTechSupport-24292E?logo=github)](https://github.com/NingyunTechSupport)
 </div>
 
@@ -31,7 +31,6 @@
 ## 访问地址
 
 - **官网主页**：`https://www.ningyun.sd.cn`
-- **名片导航页**：`https://card.ningyun.sd.cn`（选择您的技术支持）
 
 ---
 
@@ -105,7 +104,7 @@
 
 - 📧 邮箱：`nypub1916@ningyun.top`
 - 🐧 QQ：`3665881428`
-- 🌐 官网：`https://ningyun.icu`
+- 🌐 官网：`https://www.ningyun.sd.cn`
 - 📁 GitHub：[NingyunTechSupport](https://github.com/NingyunTechSupport)
 
 ---
