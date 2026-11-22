@@ -1,0 +1,15 @@
+# 全站安全响应头
+# 语法：https://developers.cloudflare.com/workers/static-assets/headers/
+# 这个文件本身不会被当作静态资源对外提供
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: geolocation=(), camera=(), microphone=(), payment=()
+
+# 注意：默认缓存策略是 public, max-age=0, must-revalidate（带 ETag，回源只花 304）
+# 对 9 个文件的站点来说这个策略性价比最高。
+# 将来如果换成带哈希的文件名（如 hero-image-1.a1b2c3.jpg），可以加上：
+#
+# /*.jpg
+#   Cache-Control: public, max-age=31536000, immutable

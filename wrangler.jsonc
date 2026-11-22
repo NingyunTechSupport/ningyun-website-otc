@@ -1,0 +1,29 @@
+{
+  // Cloudflare Workers 配置（替代原来的 Pages 项目）
+  // 文档：https://developers.cloudflare.com/workers/static-assets/
+  "$schema": "./node_modules/wrangler/config-schema.json",
+
+  // Worker 名称，也决定了 <名称>.<你的子域>.workers.dev 这个测试地址
+  // 可以和原来的 Pages 项目同名，改这里不影响已绑定的自定义域名
+  "name": "ningyun-site",
+
+  // 建议写当天日期；如果 wrangler 报「compatibility date is in the future」，
+  // 说明本地 wrangler 太旧：npm i -D wrangler@latest，或把这个日期往前调一天
+  "compatibility_date": "2026-11-22",
+
+  "assets": {
+    // 静态资源目录。本站是「仓库根目录即站点根目录」，所以用 "."
+    // 如果以后把站点文件挪进 public/，这里改成 "./public"
+    "directory": ".",
+
+    // 找不到页面时返回 404.html（需该文件存在），而不是空白 404
+    "not_found_handling": "404-page"
+  },
+
+  // 每个分支/提交都能拿到一个独立预览地址，效果等同 Pages 的 Preview Deployments
+  "preview_urls": true,
+  "previews": {}
+
+  // 纯静态站点【不要】加 "main" 和 "assets.binding"：
+  // binding 只有在存在 Worker 脚本（main）时才有效，加了反而报错。
+}

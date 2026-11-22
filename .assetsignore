@@ -1,0 +1,19 @@
+# Workers 部署时不上传的文件（语法同 .gitignore）
+# 文档：https://developers.cloudflare.com/workers/static-assets/binding/#ignoring-assets
+
+# 项目说明与 Wrangler 配置不该被公开访问
+README.md
+wrangler.jsonc
+wrangler.json
+wrangler.toml
+.assetsignore
+
+# 开发/版本控制残留
+.git/
+.github/
+node_modules/
+.wrangler/
+.wrangler-docs/
+.dev.vars
+.DS_Store
+Thumbs.db

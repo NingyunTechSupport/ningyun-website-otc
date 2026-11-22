@@ -2,867 +2,1584 @@
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="寧雲技术支持中心 - 专业Windows系统重装、OEM定制、系统美化与优化、软件部署服务">
-  <meta name="keywords" content="Windows重装,系统定制,系统美化,软件部署,山东淄博,宁雲技术支持">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>寧雲技术支持中心｜Windows 系统重装 · 定制 · 美化与运维支持</title>
+  <meta name="description" content="寧雲技术支持中心，扎根山东淄博：Windows 系统重装与激活、OEM 信息定制、系统美化与性能优化、软件批量部署、远程协助与淄博本地上门服务。价目公开、分层计价。">
+  <meta name="keywords" content="Windows重装,系统激活,系统定制,OEM定制,系统美化,系统优化,软件部署,远程协助,山东淄博,宁雲技术支持中心">
   <meta name="author" content="寧雲技术支持中心">
-  <meta name="theme-color" content="#DC2626">
-  <meta property="og:title" content="寧雲技术支持中心">
-  <meta property="og:description" content="专注Windows系统定制、优化与软件部署，为每一位用户提供高效、可靠的技术服务。">
+  <meta name="robots" content="index,follow">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#152238" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0B1220" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://ningyun.icu/">
+
+  <!-- 社交分享卡片 -->
   <meta property="og:type" content="website">
-  <title>寧雲技术支持中心 - 专业系统定制与运维服务</title>
-  <!-- 标签页图标：藏青色齿轮图标 -->
+  <meta property="og:site_name" content="寧雲技术支持中心">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="寧雲技术支持中心｜专业系统定制与运维支持">
+  <meta property="og:description" content="专注 Windows 系统定制、优化与软件部署，为每一位用户提供高效、可靠的技术服务。">
+  <meta property="og:url" content="https://ningyun.icu/">
+  <meta property="og:image" content="https://ningyun.icu/hero-image-1.jpg">
+  <meta property="og:image:alt" content="寧雲技术支持中心的服务展示图">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="寧雲技术支持中心｜专业系统定制与运维支持">
+  <meta name="twitter:description" content="Windows 系统重装、定制、美化与运维支持，远程协助与淄博本地上门服务。">
+  <meta name="twitter:image" content="https://ningyun.icu/hero-image-1.jpg">
+
+  <!-- 标签页图标：藏青色齿轮（内联 SVG，无需额外请求） -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='6' fill='none' stroke='%23152238' stroke-width='2.5'/><circle cx='16' cy='16' r='2' fill='%23152238'/><rect x='14' y='2' width='4' height='7' rx='1' fill='%23152238'/><rect x='14' y='23' width='4' height='7' rx='1' fill='%23152238'/><rect x='2' y='14' width='7' height='4' rx='1' fill='%23152238'/><rect x='23' y='14' width='7' height='4' rx='1' fill='%23152238'/></svg>">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "寧雲技术支持中心",
+    "alternateName": "Ningyun Tech Support",
+    "url": "https://ningyun.icu/",
+    "image": "https://ningyun.icu/hero-image-1.jpg",
+    "email": "nypub1916@ningyun.top",
+    "description": "提供 Windows 系统重装与激活、OEM 信息定制、系统美化与性能优化、软件批量部署、远程协助与淄博本地上门服务。",
+    "priceRange": "¥7 起",
+    "areaServed": [
+      { "@type": "AdministrativeArea", "name": "山东省淄博市" },
+      { "@type": "Country", "name": "中国" }
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "addressRegion": "山东省",
+      "addressLocality": "淄博市",
+      "addressCountry": "CN"
+    },
+    "sameAs": ["https://github.com/NingyunTechSupport"],
+    "knowsAbout": [
+      "Windows 系统重装",
+      "Windows 激活",
+      "OEM 信息定制",
+      "系统封装与映像部署",
+      "系统美化与性能优化",
+      "软件批量部署"
+    ]
+  }
+  </script>
+
   <style>
-    /* ============ CSS 变量 / 设计令牌（蓝红白 4:5:1 比例） ============ */
+    /* ============================================================
+       1. 设计令牌（蓝 / 红 / 白，暗色模式自动切换）
+       ============================================================ */
     :root {
-      --color-primary: #DC2626;
-      --color-primary-light: #F87171;
-      --color-primary-dark: #B91C1C;
-      --color-accent: #1E3A8A;
-      --color-accent-light: #3B82F6;
-      --color-accent-dark: #1E40AF;
-      --color-bg: #FFFFFF;
-      --color-surface: #F8FAFC;
-      --color-surface-alt: #FEF2F2;
-      --color-text: #0F172A;
-      --color-text-secondary: #334155;
-      --color-text-muted: #64748B;
-      --color-border: #E2E8F0;
-      --color-shadow: rgba(0,0,0,0.05);
-      --color-shadow-lg: rgba(0,0,0,0.1);
-      --color-navy: #152238;
-      --color-gold: #FFD700;
-      --color-service-bg: #E8F0F8;
-      --color-tech-bg: #FEF2F2;
-      --radius-sm: 0.5rem;
-      --radius-md: 1rem;
-      --radius-lg: 1.5rem;
-      --radius-full: 9999px;
-      --font-sans: "Inter", "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", system-ui, -apple-system, sans-serif;
-      --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      color-scheme: light;
+      --brand: #DC2626;
+      --brand-dark: #B91C1C;
+      --brand-soft: #FEF2F2;
+      --brand-ring: rgba(220, 38, 38, .28);
+
+      --navy: #152238;
+      --navy-deep: #0B1220;
+      --navy-2: #1E3A8A;
+      --gold: #FFD24A;
+
+      --bg: #FFFFFF;
+      --bg-soft: #F4F6FA;
+      --surface: #FFFFFF;
+      --surface-2: #F8FAFC;
+      --text: #0E1726;
+      --text-2: #3B4759;
+      --text-3: #66748A;
+      --border: #E3E8F0;
+      --border-strong: #CBD5E1;
+
+      --shadow-sm: 0 1px 2px rgba(14, 23, 38, .06);
+      --shadow-md: 0 4px 10px -4px rgba(14, 23, 38, .12), 0 12px 28px -16px rgba(14, 23, 38, .22);
+      --shadow-lg: 0 24px 60px -24px rgba(14, 23, 38, .35);
+
+      --radius-sm: .625rem;
+      --radius: .875rem;
+      --radius-lg: 1.25rem;
+      --radius-xl: 1.75rem;
+      --pill: 999px;
+
+      --nav-h: 68px;
+      --container: 1160px;
+      --ease: cubic-bezier(.4, 0, .2, 1);
+      --dur: .28s;
+
+      --font-sans: "Inter", "PingFang SC", "HarmonyOS Sans SC", "Microsoft YaHei UI",
+                   "Microsoft YaHei", "Hiragino Sans GB", system-ui, -apple-system, sans-serif;
     }
 
     @media (prefers-color-scheme: dark) {
       :root {
-        --color-bg: #0F172A;
-        --color-surface: #1E293B;
-        --color-surface-alt: #2D1A1A;
-        --color-service-bg: #1A2430;
-        --color-tech-bg: #2D1A1A;
-        --color-text: #F1F5F9;
-        --color-text-secondary: #CBD5E1;
-        --color-text-muted: #94A3B8;
-        --color-border: #334155;
-        --color-shadow: rgba(0,0,0,0.3);
-        --color-shadow-lg: rgba(0,0,0,0.5);
+        color-scheme: dark;
+        --bg: #0B1220;
+        --bg-soft: #101A2C;
+        --surface: #131F33;
+        --surface-2: #0F1928;
+        --text: #EEF3FA;
+        --text-2: #C3CEDF;
+        --text-3: #93A2B8;
+        --border: #22304A;
+        --border-strong: #33445F;
+        --brand-soft: #2A1518;
+        --shadow-sm: 0 1px 2px rgba(0, 0, 0, .4);
+        --shadow-md: 0 4px 12px -4px rgba(0, 0, 0, .5), 0 16px 32px -20px rgba(0, 0, 0, .7);
+        --shadow-lg: 0 24px 60px -24px rgba(0, 0, 0, .8);
       }
     }
 
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
-    body {
-      font-family: var(--font-sans);
-      background: var(--color-bg);
-      color: var(--color-text);
-      line-height: 1.6;
-      overflow-x: hidden;
-    }
-    a { color: inherit; text-decoration: none; }
-    img { max-width: 100%; display: block; }
-    ul { list-style: none; }
-    h1, h2, h3 { line-height: 1.2; font-weight: 700; }
-    h1 { font-size: clamp(2rem, 5vw, 2.8rem); }
-    h2 { font-size: clamp(1.6rem, 4vw, 2.2rem); }
-    h3 { font-size: 1.2rem; }
-    .container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; }
+    /* ============================================================
+       2. 基础样式
+       ============================================================ */
+    *, *::before, *::after { box-sizing: border-box; }
 
-    /* 粒子画布：覆盖全屏，鼠标穿透 */
-    #particleCanvas {
+    html {
+      -webkit-text-size-adjust: 100%;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      line-height: 1.7;
+      background: var(--bg);
+      color: var(--text);
+      overflow-x: clip; /* 兜底：任何意外溢出都不会撑出横向滚动条 */
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    img, svg, canvas { display: block; max-width: 100%; }
+    img { height: auto; }
+    ul, ol { margin: 0; padding: 0; list-style: none; }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; color: inherit; }
+
+    h1, h2, h3 {
+      margin: 0;
+      line-height: 1.2;
+      font-weight: 800;
+      letter-spacing: -.01em;
+      text-wrap: balance;
+    }
+    h1 { font-size: clamp(1.9rem, 4.4vw, 3rem); }
+    h2 { font-size: clamp(1.5rem, 3.2vw, 2.15rem); }
+    h3 { font-size: 1.1rem; }
+    p { margin: 0; }
+
+    :focus-visible {
+      outline: 2px solid var(--brand);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+    main:focus { outline: none; }
+
+    .skip-link {
       position: fixed;
-      top: 0;
-      left: 0;
+      top: 8px;
+      left: 8px;
+      z-index: 2000;
+      padding: .7rem 1.1rem;
+      border-radius: var(--radius-sm);
+      background: #fff;
+      color: var(--navy);
+      font-weight: 700;
+      box-shadow: var(--shadow-lg);
+      transform: translateY(-200%);
+      transition: transform var(--dur) var(--ease);
+    }
+    .skip-link:focus-visible { transform: translateY(0); }
+
+    .container {
       width: 100%;
-      height: 100%;
-      z-index: 9999;
+      max-width: var(--container);
+      margin-inline: auto;
+      padding-inline: clamp(1.15rem, 4vw, 1.75rem);
+    }
+
+    .section { padding-block: clamp(3.5rem, 7vw, 6rem); }
+    .section-head { max-width: 640px; margin: 0 auto clamp(2.25rem, 4vw, 3.25rem); text-align: center; }
+    .section-head h2 { margin-bottom: .7rem; }
+    .section-head p { color: var(--text-3); font-size: clamp(.98rem, 1.6vw, 1.08rem); }
+    .section-head .rule {
+      width: 56px; height: 4px; margin: 1.15rem auto 0;
+      border-radius: var(--pill);
+      background: linear-gradient(90deg, var(--brand), var(--brand-dark));
+    }
+
+    /* 按钮 */
+    .btn {
+      --btn-bg: transparent;
+      --btn-fg: var(--text);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: .5rem;
+      min-height: 48px;
+      padding: .8rem 1.6rem;
+      border: 1.5px solid transparent;
+      border-radius: var(--pill);
+      background: var(--btn-bg);
+      color: var(--btn-fg);
+      font-size: .98rem;
+      font-weight: 700;
+      line-height: 1.2;
+      cursor: pointer;
+      transition: transform var(--dur) var(--ease), box-shadow var(--dur) var(--ease),
+                  background-color var(--dur) var(--ease), color var(--dur) var(--ease),
+                  border-color var(--dur) var(--ease);
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn:active { transform: translateY(0); }
+
+    .btn--light { --btn-bg: #fff; --btn-fg: var(--brand-dark); box-shadow: 0 10px 24px -12px rgba(0, 0, 0, .6); }
+    .btn--light:hover { --btn-bg: var(--brand-dark); --btn-fg: #fff; }
+
+    .btn--gold { --btn-bg: var(--gold); --btn-fg: #33260A; box-shadow: 0 10px 24px -12px rgba(255, 210, 74, .8); }
+    .btn--gold:hover { --btn-bg: #FFC81F; }
+
+    .btn--ghost { --btn-fg: #fff; border-color: rgba(255, 255, 255, .5); }
+    .btn--ghost:hover { --btn-bg: #fff; --btn-fg: var(--navy); border-color: #fff; }
+
+    .btn--brand { --btn-bg: var(--brand); --btn-fg: #fff; }
+    .btn--brand:hover { --btn-bg: var(--brand-dark); }
+
+    /* ============================================================
+       3. 导航栏
+       ============================================================ */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(15, 24, 41, .88);
+      -webkit-backdrop-filter: saturate(140%) blur(10px);
+      backdrop-filter: saturate(140%) blur(10px);
+      border-bottom: 1px solid rgba(255, 255, 255, .08);
+    }
+    .navbar__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      min-height: var(--nav-h);
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: .6rem;
+      color: #fff;
+      font-weight: 800;
+      font-size: clamp(1rem, 2.6vw, 1.18rem);
+      letter-spacing: .01em;
+      white-space: nowrap;
+    }
+    .brand__mark {
+      display: grid;
+      place-items: center;
+      width: 34px; height: 34px;
+      flex: 0 0 34px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--brand), var(--brand-dark));
+      box-shadow: 0 6px 16px -6px rgba(220, 38, 38, .9);
+    }
+    .brand__mark svg { width: 19px; height: 19px; }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: clamp(1rem, 2.4vw, 2rem);
+    }
+    .nav-menu a {
+      position: relative;
+      padding: .35rem 0;
+      color: rgba(255, 255, 255, .84);
+      font-size: .96rem;
+      font-weight: 600;
+      transition: color var(--dur) var(--ease);
+    }
+    .nav-menu a:not(.nav-cta)::after {
+      content: "";
+      position: absolute;
+      left: 0; bottom: -2px;
+      width: 0; height: 2px;
+      border-radius: 2px;
+      background: #fff;
+      transition: width var(--dur) var(--ease);
+    }
+    .nav-menu a:hover { color: #fff; }
+    .nav-menu a:hover::after { width: 100%; }
+
+    .nav-cta {
+      padding: .55rem 1.25rem !important;
+      border-radius: var(--pill);
+      background: var(--brand);
+      color: #fff !important;
+      box-shadow: 0 8px 20px -10px rgba(220, 38, 38, .95);
+      transition: background-color var(--dur) var(--ease), transform var(--dur) var(--ease);
+    }
+    .nav-cta:hover { background: var(--brand-dark); transform: translateY(-1px); }
+
+    .nav-toggle {
+      display: none;
+      place-items: center;
+      width: 44px; height: 44px;
+      padding: 0;
+      border: 1px solid rgba(255, 255, 255, .22);
+      border-radius: 12px;
+      background: rgba(255, 255, 255, .06);
+      cursor: pointer;
+    }
+    .nav-toggle__bars { position: relative; display: block; width: 20px; height: 14px; }
+    .nav-toggle__bars span {
+      position: absolute;
+      left: 0;
+      width: 100%; height: 2px;
+      border-radius: 2px;
+      background: #fff;
+      transition: transform var(--dur) var(--ease), opacity var(--dur) var(--ease);
+    }
+    .nav-toggle__bars span:nth-child(1) { top: 0; }
+    .nav-toggle__bars span:nth-child(2) { top: 6px; }
+    .nav-toggle__bars span:nth-child(3) { top: 12px; }
+    .nav-toggle[aria-expanded="true"] .nav-toggle__bars span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+    .nav-toggle[aria-expanded="true"] .nav-toggle__bars span:nth-child(2) { opacity: 0; }
+    .nav-toggle[aria-expanded="true"] .nav-toggle__bars span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+
+    @media (max-width: 780px) {
+      .nav-toggle { display: grid; }
+      .nav-menu {
+        position: fixed;
+        top: var(--nav-h);
+        left: 0;
+        right: 0;
+        z-index: 99;
+        flex-direction: column;
+        align-items: stretch;
+        gap: .25rem;
+        padding: 1rem clamp(1.15rem, 4vw, 1.75rem) 1.4rem;
+        background: #0D1525;
+        border-bottom: 1px solid rgba(255, 255, 255, .1);
+        box-shadow: 0 24px 40px -24px rgba(0, 0, 0, .9);
+        transform: translateY(-10px);
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity var(--dur) var(--ease), transform var(--dur) var(--ease),
+                    visibility var(--dur) step-end;
+      }
+      .nav-menu.is-open {
+        transform: translateY(0);
+        opacity: 1;
+        visibility: visible;
+        transition: opacity var(--dur) var(--ease), transform var(--dur) var(--ease),
+                    visibility 0s;
+      }
+      .nav-menu a { padding: .8rem .25rem; font-size: 1.02rem; border-radius: 8px; }
+      .nav-cta { margin-top: .5rem; text-align: center; padding: .8rem 1.25rem !important; }
+    }
+
+    /* ============================================================
+       4. 英雄区（技术纹理背景 + 幻灯片）
+       ============================================================ */
+    .hero {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      padding-block: clamp(2.75rem, 6vw, 5rem) clamp(3rem, 6vw, 5.5rem);
+      background: var(--navy-deep);
+      color: #fff;
+    }
+    .hero__bg {
+      position: absolute;
+      inset: -24px;
+      z-index: -2;
+      background: url("./hero-bg.jpg") center / cover no-repeat;
+      filter: blur(9px) saturate(115%);
+      opacity: .55;
+      pointer-events: none;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background:
+        radial-gradient(90ch 70ch at 88% -10%, rgba(220, 38, 38, .42), transparent 62%),
+        radial-gradient(70ch 60ch at 8% 108%, rgba(30, 58, 138, .62), transparent 66%),
+        linear-gradient(112deg, rgba(7, 13, 25, .95) 0%, rgba(9, 16, 30, .86) 46%, rgba(15, 25, 44, .72) 100%);
       pointer-events: none;
     }
 
-    /* ============ 导航栏 ============ */
-    .navbar {
-      position: sticky; top: 0; z-index: 100; background: var(--color-accent);
-      box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+    .hero__grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr);
+      align-items: center;
+      gap: clamp(2rem, 5vw, 3.5rem);
     }
-    .navbar .container { display: flex; align-items: center; justify-content: space-between; height: 70px; }
-    .logo { 
-      display: flex; align-items: center; font-weight: 700; font-size: 1.4rem; color: #FFFFFF;
-    }
-    .nav-links { display: flex; gap: 2rem; align-items: center; }
-    .nav-links a {
-      font-weight: 500; color: rgba(255,255,255,0.9); transition: color var(--transition);
-      position: relative; padding: 0.25rem 0;
-    }
-    .nav-links a::after {
-      content: ''; position: absolute; bottom: 0; left: 0; width: 0; height: 2px;
-      background: #FFFFFF; transition: width var(--transition);
-    }
-    .nav-links a:hover { color: #FFFFFF; }
-    .nav-links a:hover::after { width: 100%; }
-    .nav-cta {
-      background: var(--color-primary); color: #fff; padding: 0.6rem 1.5rem; border-radius: var(--radius-full);
-      font-weight: 600; transition: background var(--transition), transform var(--transition);
-    }
-    .nav-cta:hover { background: var(--color-primary-dark); transform: translateY(-2px); }
-    .mobile-toggle { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 10px; }
-    .mobile-toggle span { width: 25px; height: 3px; background: #FFFFFF; border-radius: 2px; transition: all var(--transition); }
-    @media (max-width: 768px) {
-      .nav-links { position: fixed; top: 70px; left: 0; right: 0; background: var(--color-accent); flex-direction: column; padding: 2rem; gap: 1.5rem; border-bottom: 1px solid rgba(255,255,255,0.2); box-shadow: 0 10px 20px rgba(0,0,0,0.3); transform: translateY(-110%); transition: transform var(--transition); }
-      .nav-links.active { transform: translateY(0); }
-      .mobile-toggle { display: flex; }
+    .hero__copy { min-width: 0; }
+
+    .hero h1 { color: #fff; margin-bottom: 1.05rem; text-shadow: 0 2px 18px rgba(0, 0, 0, .45); }
+    .hero h1 .hl { color: var(--gold); }
+    .hero__lead {
+      max-width: 34em;
+      margin-bottom: 1.9rem;
+      font-size: clamp(1rem, 1.7vw, 1.1rem);
+      line-height: 1.8;
+      color: rgba(255, 255, 255, .88);
     }
 
-    /* ============ 通用区块 ============ */
-    section { padding: 5rem 0; position: relative; z-index: 1; }
-    .section-title { text-align: center; margin-bottom: 3.5rem; }
-    .section-title h2 { color: var(--color-text); margin-bottom: 0.8rem; }
-    .section-title p { color: var(--color-text-muted); max-width: 600px; margin: 0 auto; font-size: 1.1rem; }
-    .divider-custom { width: 60px; height: 4px; background: var(--color-primary); margin: 1rem auto 0; border-radius: 2px; }
+    .hero__actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-bottom: 1.9rem; }
 
-    /* ============ 英雄区（毛玻璃背景 + 幻灯片） ============ */
-    .hero {
-      position: relative; overflow: hidden; color: #fff;
-      padding: 6rem 0 5rem;
+    .hero__facts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .5rem .65rem;
+      padding-top: 1.35rem;
+      border-top: 1px solid rgba(255, 255, 255, .14);
     }
-    .hero-bg {
-      position: absolute; top: -10px; left: -10px; right: -10px; bottom: -10px;
-      background: linear-gradient(135deg, #DC2626 0%, #F87171 50%, #FEF2F2 100%);
-      background-size: cover;
-      background-position: center;
-      filter: blur(6px);
-      z-index: 0;
+    .hero__facts li {
+      display: inline-flex;
+      align-items: center;
+      gap: .4rem;
+      padding: .35rem .8rem;
+      border: 1px solid rgba(255, 255, 255, .18);
+      border-radius: var(--pill);
+      background: rgba(255, 255, 255, .07);
+      font-size: .82rem;
+      font-weight: 600;
+      color: rgba(255, 255, 255, .9);
+      white-space: nowrap;
     }
-    .hero .container {
-      position: relative; z-index: 2; display: flex; align-items: center; gap: 3rem; flex-wrap: wrap;
-    }
-    .hero-text { flex: 1 1 400px; }
-    .hero-text h1 { color: #fff; margin-bottom: 1.2rem; text-shadow: 0 2px 8px rgba(0,0,0,0.4); }
-    .hero-text h1 span { color: var(--color-gold); }
-    .hero-text p { font-size: 1.15rem; color: rgba(255,255,255,0.95); margin-bottom: 2rem; line-height: 1.7; text-shadow: 0 1px 4px rgba(0,0,0,0.4); }
-    .hero-buttons { display: flex; gap: 1rem; flex-wrap: wrap; }
-    .btn {
-      display: inline-block; padding: 0.8rem 2rem; border-radius: var(--radius-full); font-weight: 600; font-size: 1rem;
-      transition: all var(--transition); cursor: pointer; text-align: center; border: 2px solid transparent;
-      text-shadow: none;
-    }
-    .btn-primary { background: #fff; color: var(--color-primary); border-color: #fff; }
-    .btn-primary:hover { background: var(--color-primary-dark); color: #fff; border-color: var(--color-primary-dark); transform: translateY(-3px); box-shadow: 0 8px 20px rgba(0,0,0,0.3); }
-    .btn-outline { background: transparent; color: #fff; border-color: #fff; }
-    .btn-outline:hover { background: #fff; color: var(--color-primary); transform: translateY(-3px); box-shadow: 0 8px 20px rgba(0,0,0,0.2); }
-    .btn-accent { background: var(--color-gold); color: var(--color-accent); border-color: var(--color-gold); }
-    .btn-accent:hover { background: #FFC107; border-color: #FFC107; color: var(--color-accent); transform: translateY(-3px); box-shadow: 0 8px 20px rgba(255,215,0,0.4); }
-    
-    /* 幻灯片容器 */
-    .hero-image { flex: 1 1 400px; text-align: center; position: relative; }
+    .hero__facts svg { width: 14px; height: 14px; flex: 0 0 14px; color: var(--gold); }
+
+    /* 幻灯片 */
+    .hero__media { min-width: 0; }
     .slideshow {
       position: relative;
       width: 100%;
-      max-width: 500px;
-      margin: 0 auto;
-      border-radius: var(--radius-lg);
+      aspect-ratio: 8 / 5;
       overflow: hidden;
-      box-shadow: 0 20px 40px rgba(0,0,0,0.3);
-      background: #fff;
+      border-radius: var(--radius-xl);
+      border: 1px solid rgba(255, 255, 255, .16);
+      background: #16233A;
+      box-shadow: 0 32px 70px -30px rgba(0, 0, 0, .95);
     }
     .slideshow img {
-      width: 100%;
-      height: auto;
-      display: block;
-      transition: opacity 0.8s ease-in-out;
-      opacity: 0;
       position: absolute;
-      top: 0;
-      left: 0;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      transform: scale(1.02);
+      transition: opacity .9s var(--ease), transform 6s linear;
     }
-    .slideshow img.active {
-      opacity: 1;
-      position: relative;
-    }
-    .slide-dots {
+    .slideshow img.is-active { opacity: 1; transform: scale(1); }
+
+    .slideshow__dots {
       display: flex;
       justify-content: center;
-      gap: 8px;
-      margin-top: 16px;
+      gap: .35rem;
+      margin-top: .9rem;
     }
-    .slide-dot {
-      width: 10px; height: 10px;
-      border-radius: 50%;
-      background: rgba(255,255,255,0.5);
+    .slideshow__dots button {
+      display: grid;
+      place-items: center;
+      width: 26px; height: 26px;
+      padding: 0;
+      border: 0;
+      background: none;
       cursor: pointer;
-      transition: background var(--transition);
     }
-    .slide-dot.active {
-      background: var(--color-gold);
+    .slideshow__dots button::before {
+      content: "";
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, .38);
+      transition: width var(--dur) var(--ease), background-color var(--dur) var(--ease);
+    }
+    .slideshow__dots button:hover::before { background: rgba(255, 255, 255, .7); }
+    .slideshow__dots button[aria-current="true"]::before { width: 22px; border-radius: var(--pill); background: var(--gold); }
+
+    @media (max-width: 900px) {
+      .hero__grid { grid-template-columns: minmax(0, 1fr); }
+      .hero__media { order: 2; max-width: 560px; width: 100%; margin-inline: auto; }
     }
 
-    /* ============ 核心服务（浅藏蓝背景 + 增强悬停发光） ============ */
-    .services { background: var(--color-service-bg); }
-    .services-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem; }
-    .service-card {
-      flex: 0 1 300px; max-width: 360px;
-      background: #fff; border: 2px solid transparent; border-radius: var(--radius-md);
-      padding: 2rem 1.5rem; text-align: center; transition: all var(--transition);
-      box-shadow: 0 4px 12px var(--color-shadow); color: #000;
+    /* ============================================================
+       5. 核心服务
+       ============================================================ */
+    .services { background: var(--bg-soft); }
+    .services__grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 288px), 1fr));
+      gap: clamp(1rem, 2vw, 1.5rem);
     }
-    .service-card:hover {
-      transform: translateY(-8px);
-      box-shadow: 0 16px 32px rgba(220,38,38,0.25), 0 0 0 4px rgba(220,38,38,0.15);
-      border-color: var(--color-primary-light);
+    .card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: .7rem;
+      padding: clamp(1.5rem, 2.6vw, 2rem);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      background: var(--surface);
+      box-shadow: var(--shadow-sm);
+      transition: transform var(--dur) var(--ease), box-shadow var(--dur) var(--ease),
+                  border-color var(--dur) var(--ease);
     }
-    .service-icon { width: 60px; height: 60px; margin: 0 auto 1.5rem; background: var(--color-primary); color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
-    .service-card h3 { margin-bottom: 0.8rem; color: #000; }
-    .service-card p { color: #000; font-size: 0.95rem; }
+    .card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      box-shadow: 0 0 0 0 var(--brand-ring);
+      transition: box-shadow var(--dur) var(--ease);
+      pointer-events: none;
+    }
+    .card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(220, 38, 38, .35);
+      box-shadow: var(--shadow-md);
+    }
+    .card:hover::after { box-shadow: 0 0 0 4px var(--brand-ring); }
 
-    /* ============ 技术栈（红色背景 + 悬停蓝色亮起） ============ */
-    .tech-stack { background: var(--color-tech-bg); }
-    .tech-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; }
-    .tech-tag {
-      background: #fff;
-      border: 2px solid #FECACA;
-      border-radius: var(--radius-full);
-      padding: 0.7rem 1.5rem;
-      font-weight: 500;
-      color: var(--color-accent);
-      transition: all var(--transition);
-      cursor: default;
-    }
-    .tech-tag:hover {
-      background: var(--color-accent);
+    .card__icon {
+      display: grid;
+      place-items: center;
+      width: 48px; height: 48px;
+      margin-bottom: .35rem;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--brand), var(--brand-dark));
       color: #fff;
-      border-color: var(--color-accent-light);
-      transform: translateY(-3px);
-      box-shadow: 0 6px 20px rgba(30,58,138,0.45), 0 0 0 3px rgba(59,130,246,0.25);
+      box-shadow: 0 12px 22px -12px rgba(220, 38, 38, .85);
+    }
+    .card__icon svg { width: 23px; height: 23px; }
+    .card h3 { color: var(--text); }
+    .card p { color: var(--text-2); font-size: .95rem; }
+
+    /* ============================================================
+       6. 技术栈
+       ============================================================ */
+    .tech { background: var(--bg); }
+    .tech__grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: .65rem;
+      max-width: 900px;
+      margin-inline: auto;
+    }
+    .tech__grid li {
+      padding: .55rem 1.05rem;
+      border: 1px solid var(--border);
+      border-radius: var(--pill);
+      background: var(--surface-2);
+      color: var(--text-2);
+      font-size: .9rem;
+      font-weight: 600;
+      transition: color var(--dur) var(--ease), background-color var(--dur) var(--ease),
+                  border-color var(--dur) var(--ease), transform var(--dur) var(--ease);
+    }
+    .tech__grid li:hover {
+      transform: translateY(-2px);
+      border-color: rgba(220, 38, 38, .4);
+      background: var(--brand);
+      color: #fff;
     }
 
-    /* ============ 关于我们（藏青色） ============ */
-    .about { background: var(--color-navy); color: #fff; }
-    .about .section-title h2 { color: #fff; }
-    .about .section-title p { color: rgba(255,255,255,0.8); }
-    .about .divider-custom { background: #fff; }
-    .about-content { display: flex; align-items: center; gap: 3rem; flex-wrap: wrap; }
-    .about-text { flex: 1 1 400px; }
-    .about-text p { margin-bottom: 1.2rem; color: rgba(255,255,255,0.9); }
-    .about-text strong { color: #fff; }
-    .about-image { flex: 1 1 300px; text-align: center; }
-    .about-image img { border-radius: var(--radius-lg); box-shadow: 0 16px 32px rgba(0,0,0,0.3); max-width: 320px; background: #E2E8F0; }
-    .about .btn-outline { color: #fff; border-color: #fff; }
-    .about .btn-outline:hover { background: #fff; color: var(--color-navy); }
-
-    /* ============ 联系 CTA ============ */
-    .contact-cta {
-      background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
-      color: #fff; text-align: center; padding: 4rem 0;
+    /* ============================================================
+       7. 关于我们
+       ============================================================ */
+    .about {
+      background:
+        radial-gradient(70ch 50ch at 92% 0%, rgba(30, 58, 138, .55), transparent 60%),
+        linear-gradient(160deg, #17253C 0%, #101A2C 100%);
+      color: #fff;
     }
-    .contact-cta h2 { color: #fff; margin-bottom: 1rem; }
-    .contact-cta p { color: rgba(255,255,255,0.85); margin-bottom: 2rem; font-size: 1.1rem; }
-    .contact-cta .btn { background: #fff; color: var(--color-primary); border: none; }
-    .contact-cta .btn:hover { background: var(--color-accent-light); color: #fff; }
-
-    /* ============ 页脚 ============ */
-    .footer {
-      background: var(--color-accent); color: rgba(255,255,255,0.8); padding: 2rem 0; font-size: 0.9rem;
+    .about__grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr);
+      align-items: center;
+      gap: clamp(2rem, 5vw, 3.5rem);
     }
-    .footer .container { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
-    .footer a { color: #fff; text-decoration: underline; }
-    .footer a:hover { color: var(--color-primary-light); }
-
-    /* ============ 弹窗通用样式 ============ */
-    .modal-overlay {
-      position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.6); z-index: 10000;
-      display: flex; align-items: center; justify-content: center; padding: 20px;
-      opacity: 0; visibility: hidden; transition: opacity 0.3s ease, visibility 0.3s ease;
-      backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px);
+    .about__copy { min-width: 0; }
+    .about__copy h2 { color: #fff; margin-bottom: .7rem; }
+    .about__kicker {
+      display: inline-block;
+      margin-bottom: 1rem;
+      padding: .3rem .85rem;
+      border: 1px solid rgba(255, 210, 74, .45);
+      border-radius: var(--pill);
+      background: rgba(255, 210, 74, .12);
+      color: var(--gold);
+      font-size: .8rem;
+      font-weight: 700;
+      letter-spacing: .04em;
     }
-    .modal-overlay.active { opacity: 1; visibility: visible; }
-    .modal-content {
-      background: var(--color-surface); border-radius: var(--radius-lg); max-width: 400px; width: 100%; padding: 30px 20px 20px;
-      box-shadow: 0 20px 50px rgba(0,0,0,0.3); position: relative; text-align: center;
-      border: 1px solid var(--color-border); transform: scale(0.9); transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+    .about__copy p { margin-bottom: 1rem; color: rgba(255, 255, 255, .84); }
+    .about__copy strong { color: #fff; }
+    .about__copy .btn { margin-top: .75rem; }
+
+    .about__media { min-width: 0; }
+    .about__media figure {
+      margin: 0;
+      max-width: 340px;
+      margin-inline: auto;
+    }
+    .about__media img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-radius: var(--radius-xl);
+      border: 1px solid rgba(255, 255, 255, .18);
+      box-shadow: 0 30px 60px -30px rgba(0, 0, 0, .85);
+    }
+    .about__media figcaption {
+      margin-top: .85rem;
+      text-align: center;
+      font-size: .84rem;
+      color: rgba(255, 255, 255, .6);
+    }
+
+    @media (max-width: 900px) {
+      .about__grid { grid-template-columns: minmax(0, 1fr); }
+      .about__media { order: 2; }
+    }
+
+    /* ============================================================
+       8. 联系 CTA
+       ============================================================ */
+    .contact {
+      position: relative;
       overflow: hidden;
+      text-align: center;
+      color: #fff;
+      background: linear-gradient(135deg, var(--brand) 0%, var(--brand-dark) 100%);
     }
-    .modal-overlay.active .modal-content { transform: scale(1); }
-    .modal-close {
-      position: absolute; top: 12px; right: 16px; background: none; border: none; font-size: 24px; line-height: 1; cursor: pointer;
-      color: var(--color-text-secondary); transition: color 0.2s; padding: 4px; z-index: 10;
+    .contact::before {
+      content: "";
+      position: absolute;
+      inset: -40% -10% auto -10%;
+      height: 120%;
+      background: radial-gradient(60ch 40ch at 50% 0%, rgba(255, 255, 255, .18), transparent 70%);
+      pointer-events: none;
     }
-    .modal-close:hover { color: var(--color-primary); }
+    .contact .container { position: relative; }
+    .contact h2 { color: #fff; margin-bottom: .85rem; }
+    .contact__lead { max-width: 560px; margin: 0 auto 1.9rem; color: rgba(255, 255, 255, .9); }
+    .contact__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; }
+    .contact__meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: .5rem .65rem;
+      margin-top: 1.9rem;
+      font-size: .88rem;
+    }
+    .contact__meta li {
+      display: inline-flex;
+      align-items: center;
+      gap: .4rem;
+      padding: .4rem .9rem;
+      border-radius: var(--pill);
+      background: rgba(0, 0, 0, .18);
+      color: rgba(255, 255, 255, .95);
+    }
+    .contact__meta svg { width: 14px; height: 14px; flex: 0 0 14px; }
 
-    /* 滑动容器 */
-    .slider-wrapper {
+    /* ============================================================
+       9. 页脚
+       ============================================================ */
+    .footer {
+      padding-block: 2.25rem;
+      background: #0A1018;
+      color: rgba(255, 255, 255, .62);
+      font-size: .88rem;
+    }
+    .footer__inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem 1.5rem;
+    }
+    .footer__links { display: flex; flex-wrap: wrap; gap: 1.15rem; }
+    .footer a { color: rgba(255, 255, 255, .82); font-weight: 600; transition: color var(--dur) var(--ease); }
+    .footer a:hover { color: var(--gold); }
+
+    /* ============================================================
+       10. 弹窗 / 灯箱
+       ============================================================ */
+    .modal {
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      display: grid;
+      place-items: center;
+      padding: 1rem;
+      background: rgba(6, 11, 20, .68);
+      -webkit-backdrop-filter: blur(6px);
+      backdrop-filter: blur(6px);
+    }
+    .modal[hidden] { display: none; }
+
+    .modal__dialog {
       position: relative;
       width: 100%;
-      overflow: hidden;
-      touch-action: pan-y;
+      max-width: 400px;
+      max-height: calc(100dvh - 2rem);
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      padding: 1.6rem 1.25rem 1.25rem;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      background: var(--surface);
+      box-shadow: var(--shadow-lg);
+      text-align: center;
+      animation: pop .3s cubic-bezier(.34, 1.4, .64, 1);
     }
-    .slider-inner {
-      display: flex;
-      transition: transform 0.4s ease;
-      width: 200%;
+    @keyframes pop {
+      from { opacity: 0; transform: scale(.94) translateY(8px); }
+      to { opacity: 1; transform: none; }
     }
-    .slider-slide {
+
+    .modal__title { font-size: 1.15rem; font-weight: 800; color: var(--text); }
+    .modal__sub { margin-top: .3rem; font-size: .85rem; color: var(--text-3); }
+
+    .modal__close {
+      position: absolute;
+      top: .65rem; right: .65rem;
+      display: grid;
+      place-items: center;
+      width: 38px; height: 38px;
+      padding: 0;
+      border: 1px solid transparent;
+      border-radius: 50%;
+      background: none;
+      color: var(--text-3);
+      font-size: 1.3rem;
+      line-height: 1;
+      cursor: pointer;
+      transition: background-color var(--dur) var(--ease), color var(--dur) var(--ease);
+    }
+    .modal__close:hover { background: var(--surface-2); color: var(--brand); }
+
+    .slider { position: relative; margin-top: 1.1rem; overflow: hidden; border-radius: var(--radius); touch-action: pan-y; }
+    .slider__track { display: flex; width: 200%; transition: transform .38s var(--ease); }
+    .slider__slide {
       width: 50%;
-      flex-shrink: 0;
+      flex: 0 0 50%;
       display: flex;
       flex-direction: column;
       align-items: center;
-      padding: 0 10px;
+      gap: .55rem;
+      padding: 0 .35rem;
     }
-    .slider-img {
-      width: 200px;
-      height: 200px;
-      object-fit: contain;
-      border-radius: var(--radius-md);
-      border: 1px solid var(--color-border);
+
+    .thumb {
+      display: grid;
+      place-items: center;
+      width: 100%;
+      max-width: 290px;
+      margin-inline: auto;
+      padding: .6rem;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
       background: #fff;
-      padding: 8px;
-      margin-bottom: 12px;
+      cursor: zoom-in;
+      transition: transform var(--dur) var(--ease), box-shadow var(--dur) var(--ease), border-color var(--dur) var(--ease);
     }
-    .slider-img.clickable {
-      cursor: pointer;
-      transition: transform var(--transition), box-shadow var(--transition);
-    }
-    .slider-img.clickable:hover {
-      transform: scale(1.05);
-      box-shadow: 0 4px 16px rgba(0,0,0,0.15);
-    }
-    .slider-label {
-      font-size: 0.85rem;
-      color: var(--color-text-secondary);
-      margin-top: 8px;
-      font-weight: 500;
-    }
-    .click-hint {
-      font-size: 0.7rem;
-      color: var(--color-text-muted);
-      margin-top: 2px;
-    }
-
-    /* 滑动提示文字 */
-    .slide-tip {
-      font-size: 0.8rem;
-      color: var(--color-primary);
-      margin-top: 12px;
-      font-weight: 500;
-      animation: gentleBounce 2s ease-in-out infinite;
-    }
-    @keyframes gentleBounce {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-4px); }
-    }
-
-    /* 箭头按钮 */
-    .slider-arrow {
-      position: absolute;
-      top: 50%;
-      transform: translateY(-50%);
-      width: 36px;
-      height: 36px;
-      border-radius: 50%;
-      background: rgba(255,255,255,0.9);
-      border: 1px solid var(--color-border);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      cursor: pointer;
-      color: var(--color-text);
-      font-size: 1.2rem;
-      transition: background var(--transition), color var(--transition);
-      z-index: 5;
-    }
-    .slider-arrow:hover {
-      background: var(--color-primary);
-      color: #fff;
-      border-color: var(--color-primary);
-    }
-    .slider-arrow-left { left: 5px; }
-    .slider-arrow-right { right: 5px; }
-
-    /* 圆点指示器 */
-    .slider-dots {
-      display: flex;
-      justify-content: center;
-      gap: 8px;
-      margin-top: 16px;
-    }
-    .dot {
-      width: 10px; height: 10px;
-      border-radius: 50%;
-      background: var(--color-border);
-      cursor: pointer;
-      transition: background var(--transition);
-    }
-    .dot.active {
-      background: var(--color-primary);
-    }
-
-    /* ============ 全屏图片灯箱 ============ */
-    .lightbox-overlay {
-      position: fixed; top: 0; left: 0; width: 100%; height: 100%;
-      background: rgba(0,0,0,0.9); z-index: 10001;
-      display: flex; align-items: center; justify-content: center;
-      padding: 20px;
-      opacity: 0; visibility: hidden; transition: opacity 0.3s;
-      cursor: pointer;
-    }
-    .lightbox-overlay.active { opacity: 1; visibility: visible; }
-    .lightbox-img {
-      max-width: 90%;
-      max-height: 90%;
+    .thumb img {
+      width: 100%;
+      max-height: clamp(180px, 34vh, 240px);
       object-fit: contain;
-      border-radius: var(--radius-md);
-      cursor: default;
-      box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+      border-radius: 6px;
     }
-    .lightbox-close {
-      position: absolute; top: 20px; right: 30px;
-      background: rgba(255,255,255,0.15);
-      border: none; font-size: 32px; line-height: 1; cursor: pointer;
-      color: #fff; width: 44px; height: 44px; border-radius: 50%;
-      display: flex; align-items: center; justify-content: center;
-      transition: background var(--transition);
-      z-index: 5;
-    }
-    .lightbox-close:hover { background: rgba(255,255,255,0.3); }
+    .thumb:hover { transform: translateY(-2px); border-color: var(--brand); box-shadow: var(--shadow-md); }
 
-    /* 响应式微调 */
-    @media (max-width: 480px) {
-      .modal-content { padding: 24px 16px 16px; max-width: 320px; }
-      .slider-img { width: 160px; height: 160px; }
+    .slider__label { font-size: .9rem; font-weight: 700; color: var(--text); }
+    .slider__hint {
+      display: inline-flex;
+      align-items: center;
+      gap: .35rem;
+      font-size: .78rem;
+      color: var(--brand);
+      font-weight: 600;
+      animation: nudge 2.4s var(--ease) infinite;
     }
+    @keyframes nudge {
+      0%, 100% { transform: translateX(0); }
+      50% { transform: translateX(5px); }
+    }
+
+    .slider__nav {
+      position: absolute;
+      top: 42%;
+      display: grid;
+      place-items: center;
+      width: 36px; height: 36px;
+      padding: 0;
+      border: 1px solid var(--border);
+      border-radius: 50%;
+      background: var(--surface);
+      color: var(--text-2);
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      transition: background-color var(--dur) var(--ease), color var(--dur) var(--ease),
+                  border-color var(--dur) var(--ease), transform var(--dur) var(--ease);
+    }
+    .slider__nav:hover { background: var(--brand); border-color: var(--brand); color: #fff; }
+    .slider__nav:disabled { opacity: .35; cursor: default; transform: none; }
+    .slider__nav--prev { left: 0; }
+    .slider__nav--next { right: 0; }
+
+    .slider__dots { display: flex; justify-content: center; gap: .4rem; margin-top: .9rem; }
+    .slider__dots button {
+      width: 9px; height: 9px;
+      padding: 0;
+      border: 0;
+      border-radius: 50%;
+      background: var(--border-strong);
+      cursor: pointer;
+      transition: width var(--dur) var(--ease), background-color var(--dur) var(--ease);
+    }
+    .slider__dots button[aria-current="true"] { width: 22px; border-radius: var(--pill); background: var(--brand); }
+
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 1100;
+      display: grid;
+      place-items: center;
+      padding: 1.25rem;
+      background: rgba(3, 6, 12, .94);
+      cursor: zoom-out;
+    }
+    .lightbox[hidden] { display: none; }
+    .lightbox img {
+      max-width: 100%;
+      max-height: calc(100dvh - 2.5rem);
+      object-fit: contain;
+      border-radius: var(--radius);
+      box-shadow: 0 30px 80px -30px rgba(0, 0, 0, .9);
+      cursor: default;
+    }
+    .lightbox__close {
+      position: absolute;
+      top: 1rem; right: 1rem;
+      display: grid;
+      place-items: center;
+      width: 44px; height: 44px;
+      padding: 0;
+      border: 1px solid rgba(255, 255, 255, .25);
+      border-radius: 50%;
+      background: rgba(255, 255, 255, .12);
+      color: #fff;
+      font-size: 1.35rem;
+      line-height: 1;
+      cursor: pointer;
+    }
+    .lightbox__close:hover { background: rgba(255, 255, 255, .26); }
+
+    /* ============================================================
+       11. 粒子画布 + 动效降级
+       ============================================================ */
+    #particleCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 50;
+      pointer-events: none;
+      opacity: .75;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: .001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .001ms !important;
+      }
+      .slideshow img { transition: opacity .001ms linear; }
+      #particleCanvas { display: none; }
+    }
+
+    /* 页面锚点避开吸顶导航 */
+    :target, section { scroll-margin-top: calc(var(--nav-h) + 8px); }
   </style>
 </head>
 <body>
-  <!-- 动态粒子画布（稀疏、连线保留） -->
-  <canvas id="particleCanvas"></canvas>
+  <a class="skip-link" href="#main">跳到主要内容</a>
 
-  <!-- ========== 导航栏 ========== -->
-  <nav class="navbar" role="navigation" aria-label="主导航">
-    <div class="container">
-      <a href="#" class="logo" aria-label="寧雲技术支持中心首页">
+  <canvas id="particleCanvas" aria-hidden="true"></canvas>
+
+  <!-- ============================ 导航栏 ============================ -->
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a class="brand" href="#home" aria-label="寧雲技术支持中心 · 返回首页">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="3.2"></circle>
+            <path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1.03 1.56V21a2 2 0 1 1-4 0v-.11A1.7 1.7 0 0 0 8.9 19.3a1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.7 1.7 0 0 0 4.7 15a1.7 1.7 0 0 0-1.56-1.03H3a2 2 0 1 1 0-4h.11A1.7 1.7 0 0 0 4.7 8.9a1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.7 1.7 0 0 0 9 4.7a1.7 1.7 0 0 0 1.03-1.56V3a2 2 0 1 1 4 0v.11A1.7 1.7 0 0 0 15.1 4.7a1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.7 1.7 0 0 0 19.3 9v.11a1.7 1.7 0 0 0 1.56 1.03H21a2 2 0 1 1 0 4h-.11a1.7 1.7 0 0 0-1.49.86z"></path>
+          </svg>
+        </span>
         <span>寧雲技术支持中心</span>
       </a>
-      <div class="nav-links" id="navLinks">
+
+      <button class="nav-toggle" id="navToggle" type="button"
+              aria-expanded="false" aria-controls="navMenu" aria-label="展开导航菜单">
+        <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu" aria-label="主导航">
         <a href="#services">服务项目</a>
         <a href="#tech">技术栈</a>
         <a href="#about">关于我们</a>
         <a href="#contact" class="nav-cta">联系我们</a>
-      </div>
-      <div class="mobile-toggle" id="mobileToggle" aria-label="菜单">
-        <span></span><span></span><span></span>
-      </div>
+      </nav>
     </div>
-  </nav>
+  </header>
 
-  <main>
-    <!-- ========== 英雄区（毛玻璃背景 + 幻灯片） ========== -->
-    <section class="hero" id="home">
-      <div class="hero-bg" style="background-image: url('./hero-bg.jpg'); background-size: cover; background-position: center;"
-           onerror="this.style.background='linear-gradient(135deg, #DC2626 0%, #F87171 50%, #FEF2F2 100%)';"></div>
+  <main id="main" tabindex="-1">
+    <!-- ============================ 英雄区 ============================ -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero__bg" aria-hidden="true"></div>
       <div class="container">
-        <div class="hero-text">
-          <h1>专业<span>系统定制</span>与<span>运维支持</span></h1>
-          <p>寧雲技术支持中心，扎根山东淄博，面向全国提供远程及本地技术服务。从系统重装到个性化美化，从软件部署到OEM定制，为您打造稳定、高效、美观的Windows环境。</p>
-          <div class="hero-buttons">
-            <a href="#services" class="btn btn-primary">了解服务</a>
-            <a href="javascript:void(0);" id="priceBtn" class="btn btn-accent">咨询价格</a>
-            <a href="#contact" class="btn btn-outline">立即联系</a>
+        <div class="hero__grid">
+          <div class="hero__copy">
+            <h1 id="hero-title">专业<span class="hl">系统定制</span>与<span class="hl">运维支持</span></h1>
+            <p class="hero__lead">
+              寧雲技术支持中心，扎根山东淄博，面向全国提供远程及本地技术服务。
+              从系统重装到个性化美化，从软件部署到 OEM 定制，为您打造稳定、高效、美观的 Windows 环境。
+            </p>
+
+            <div class="hero__actions">
+              <a href="#services" class="btn btn--light">了解服务</a>
+              <button type="button" class="btn btn--gold" id="priceBtn">咨询价格</button>
+              <a href="#contact" class="btn btn--ghost">立即联系</a>
+            </div>
+
+            <ul class="hero__facts">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                全国远程协助
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                淄博本地上门
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                分层透明计价
+              </li>
+            </ul>
           </div>
-        </div>
-        <div class="hero-image">
-          <div class="slideshow" id="slideshow">
-            <img src="./hero-image-1.jpg" alt="服务展示1" class="active" onerror="this.src='https://placehold.co/500x350/FFFFFF/DC2626?text=Windows+定制服务'">
-            <img src="./hero-image-2.jpg" alt="服务展示2" onerror="this.src='https://placehold.co/500x350/FFFFFF/1E3A8A?text=系统优化'">
-            <img src="./hero-image-3.jpg" alt="服务展示3" onerror="this.src='https://placehold.co/500x350/FFFFFF/DC2626?text=正版授权'">
-          </div>
-          <div class="slide-dots" id="slideDots">
-            <span class="slide-dot active" data-index="0"></span>
-            <span class="slide-dot" data-index="1"></span>
-            <span class="slide-dot" data-index="2"></span>
+
+          <div class="hero__media">
+            <div class="slideshow" id="slideshow" aria-label="服务展示图轮播">
+              <img src="./hero-image-1.jpg" alt="Windows 系统定制服务展示" class="is-active"
+                   width="1920" height="1200" fetchpriority="high" decoding="async">
+              <img src="./hero-image-2.jpg" alt="系统优化与部署服务展示"
+                   width="1920" height="1200" loading="lazy" decoding="async">
+              <img src="./hero-image-3.jpg" alt="正版授权与系统激活服务展示"
+                   width="1920" height="1200" loading="lazy" decoding="async">
+            </div>
+            <div class="slideshow__dots" id="slideDots" role="tablist" aria-label="选择展示图">
+              <button type="button" role="tab" aria-current="true" aria-label="第 1 张展示图"></button>
+              <button type="button" role="tab" aria-current="false" aria-label="第 2 张展示图"></button>
+              <button type="button" role="tab" aria-current="false" aria-label="第 3 张展示图"></button>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ========== 核心服务（浅藏蓝背景 + 增强悬停发光） ========== -->
-    <section id="services" class="services" aria-labelledby="services-title">
+    <!-- ============================ 核心服务 ============================ -->
+    <section class="section services" id="services" aria-labelledby="services-title">
       <div class="container">
-        <div class="section-title">
+        <div class="section-head">
           <h2 id="services-title">核心服务</h2>
-          <p>我们提供全流程的 Windows 系统解决方案，覆盖个人电脑到企业批量部署。</p>
-          <div class="divider-custom"></div>
+          <p>全流程的 Windows 系统解决方案，覆盖个人电脑到小型企业批量部署。</p>
+          <div class="rule" aria-hidden="true"></div>
         </div>
-        <div class="services-grid">
-          <article class="service-card">
-            <div class="service-icon">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+
+        <div class="services__grid">
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"></path><path d="M21 3v6h-6"></path></svg>
             </div>
             <h3>Windows 系统重装</h3>
-            <p>纯净安装、驱动适配、数据备份恢复，告别卡顿蓝屏，系统焕然一新。</p>
+            <p>纯净安装、驱动适配、数据备份与恢复，告别卡顿蓝屏，系统焕然一新。</p>
           </article>
-          <article class="service-card">
-            <div class="service-icon">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"></rect><path d="M8 21h8M12 17v4"></path></svg>
             </div>
             <h3>OEM 系统定制</h3>
-            <p>个性化品牌信息、预装软件、系统封装，让每一台电脑都带有您的印记。</p>
+            <p>品牌信息写入、预装软件、系统封装与 OEM Logo 恢复，让每台电脑都带有您的印记。</p>
           </article>
-          <article class="service-card">
-            <div class="service-icon">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 113 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.1 4.3 4.7.7-3.4 3.3.8 4.7-4.2-2.2-4.2 2.2.8-4.7L5.2 8l4.7-.7L12 3z"></path></svg>
             </div>
             <h3>系统美化优化</h3>
-            <p>界面定制、主题安装、性能调优、垃圾清理，让系统既好看又流畅。</p>
+            <p>主题、图标、字体与壁纸个性化，配合启动项管理与性能调优，既好看又流畅。</p>
           </article>
-          <article class="service-card">
-            <div class="service-icon">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 002 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/></svg>
+
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><path d="M3.3 7 12 12l8.7-5M12 22V12"></path></svg>
             </div>
             <h3>软件批量部署</h3>
-            <p>常用软件一键安装包定制，网络同传部署，节省大量装机时间。</p>
+            <p>常用软件一键安装包定制、网络同传部署，大幅节省装机与交付时间。</p>
           </article>
-          <article class="service-card">
-            <div class="service-icon">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M12 8v8M8 12h8"/></svg>
+
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="M9.5 12l1.9 1.9L15 10"></path></svg>
             </div>
-            <h3>正版系统</h3>
-            <p>提供正版Windows系统授权与激活服务，确保系统安全稳定、后续无忧。</p>
+            <h3>正版系统与激活</h3>
+            <p>提供系统安装、KMS 与零售密钥激活等分层方案，确保系统安全稳定、后续无忧。</p>
+          </article>
+
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 15.5a6 6 0 1 1 15 0"></path><rect x="2.5" y="14" width="4" height="7" rx="2"></rect><rect x="17.5" y="14" width="4" height="7" rx="2"></rect><path d="M20 21v.5a2 2 0 0 1-2 2h-3"></path></svg>
+            </div>
+            <h3>远程协助与排障</h3>
+            <p>远程连接实时处理蓝屏、驱动异常、软件报错等问题，足不出户即可解决。</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ========== 技术栈（红色背景 + 悬停蓝色亮起） ========== -->
-    <section id="tech" class="tech-stack" aria-labelledby="tech-title">
+    <!-- ============================ 技术栈 ============================ -->
+    <section class="section tech" id="tech" aria-labelledby="tech-title">
       <div class="container">
-        <div class="section-title">
-          <h2 id="tech-title">技术栈 & 工具</h2>
-          <p>我们熟练运用以下工具与技术，保障服务专业高效。</p>
-          <div class="divider-custom"></div>
+        <div class="section-head">
+          <h2 id="tech-title">技术栈 &amp; 工具</h2>
+          <p>熟练运用以下工具与技术，保障服务专业、高效、可复现。</p>
+          <div class="rule" aria-hidden="true"></div>
         </div>
-        <div class="tech-grid">
-          <div class="tech-tag">Windows ADK</div>
-          <div class="tech-tag">映像部署</div>
-          <div class="tech-tag">注册表优化</div>
-          <div class="tech-tag">系统安全</div>
-          <div class="tech-tag">自动化脚本</div>
-          <div class="tech-tag">远程协助</div>
-          <div class="tech-tag">云备份</div>
-          <div class="tech-tag">系统封装</div>
-          <div class="tech-tag">OEM信息恢复</div>
-        </div>
+        <ul class="tech__grid">
+          <li>Windows ADK</li>
+          <li>映像部署</li>
+          <li>系统封装</li>
+          <li>注册表优化</li>
+          <li>驱动适配</li>
+          <li>自动化脚本</li>
+          <li>系统安全加固</li>
+          <li>OEM 信息恢复</li>
+          <li>云备份</li>
+          <li>远程协助</li>
+        </ul>
       </div>
     </section>
 
-    <!-- ========== 关于我们 ========== -->
-    <section id="about" class="about" aria-labelledby="about-title">
+    <!-- ============================ 关于我们 ============================ -->
+    <section class="section about" id="about" aria-labelledby="about-title">
       <div class="container">
-        <div class="section-title">
-          <h2 id="about-title">关于寧雲</h2>
-          <p>一位热爱技术、注重细节的独立技术人。</p>
-          <div class="divider-custom"></div>
-        </div>
-        <div class="about-content">
-          <div class="about-text">
-            <p>我是<strong>寧雲</strong>，寧雲技术支持中心的创始人及唯一负责人。作为一名资深IT爱好者，我始终相信「让技术回归服务」的理念。</p>
-            <p>不同于一键重装软件，我提供的是<strong>人工精细化服务</strong>：针对每一台电脑的硬件配置与使用习惯，定制最适合的系统方案。无论您是个人用户还是小型企业，都能在这里得到耐心、细致的支持。</p>
+        <div class="about__grid">
+          <div class="about__copy">
+            <span class="about__kicker">ABOUT · 关于寧雲</span>
+            <h2 id="about-title">一位热爱技术、注重细节的独立技术人</h2>
+            <p>我是<strong>寧雲</strong>，寧雲技术支持中心的创始人及唯一负责人。作为一名资深 IT 爱好者，我始终相信「让技术回归服务」。</p>
+            <p>不同于一键重装软件，我提供的是<strong>人工精细化服务</strong>：针对每一台电脑的硬件配置与使用习惯，定制最合适的系统方案。无论您是个人用户还是小型企业，都能在这里得到耐心、细致的支持。</p>
             <p>坐标山东淄博，提供远程协助及本地上门服务（限淄博区域）。期待用我的专业，解决您的电脑烦恼。</p>
-            <a href="#contact" class="btn btn-outline" style="margin-top:1rem;">与我沟通</a>
+            <a href="#contact" class="btn btn--ghost">与我沟通</a>
           </div>
-          <div class="about-image">
-            <img src="./about-image.jpg" alt="寧雲" width="300" height="300" loading="lazy"
-                 onerror="this.src='https://placehold.co/300x300/FFFFFF/DC2626?text=寧雲';this.style.background='none';">
+
+          <div class="about__media">
+            <figure>
+              <img src="./about-image.jpg" alt="寧雲技术支持中心负责人 寧雲 的照片"
+                   width="800" height="800" loading="lazy" decoding="async">
+              <figcaption>寧雲 · 创始人 / 技术支持</figcaption>
+            </figure>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ========== 联系 CTA ========== -->
-    <section id="contact" class="contact-cta" aria-labelledby="contact-title">
+    <!-- ============================ 联系 CTA ============================ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
       <div class="container">
         <h2 id="contact-title">准备好让电脑焕然一新了吗？</h2>
-        <p>选择您需要的技术支持专家，让我们为您提供专业服务。</p>
-        <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; margin-bottom:2rem;">
-          <a href="https://card.ningyun.sd.cn" class="btn" style="background:#fff; color:var(--color-primary);">
-            选择您的技术支持
-          </a>
+        <p class="contact__lead">选择您需要的技术支持专家，让我们为您提供专业服务。</p>
+
+        <div class="contact__actions">
+          <a class="btn btn--light" href="https://card.ningyun.sd.cn">选择您的技术支持</a>
+          <button type="button" class="btn btn--ghost" id="priceBtnAlt">查看服务价目表</button>
         </div>
-        <p style="font-size:0.9rem; opacity:0.9;">山东淄博 &nbsp;|&nbsp; nypub1916@ningyun.top</p>
+
+        <ul class="contact__meta">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 7 9 6 9-6"></path><rect x="2" y="4" width="20" height="16" rx="2"></rect></svg>
+            <a href="mailto:nypub1916@ningyun.top">nypub1916@ningyun.top</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            山东 · 淄博
+          </li>
+        </ul>
       </div>
     </section>
   </main>
 
-  <!-- ========== 页脚 ========== -->
-  <footer class="footer" role="contentinfo">
-    <div class="container">
+  <!-- ============================ 页脚 ============================ -->
+  <footer class="footer">
+    <div class="container footer__inner">
       <span>&copy; 2026 寧雲技术支持中心. All rights reserved.</span>
-      <span>
-        <a href="https://github.com/NingyunTechSupport" target="_blank" rel="noopener">GitHub</a>
-      </span>
+      <nav class="footer__links" aria-label="页脚导航">
+        <a href="https://github.com/NingyunTechSupport" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://card.ningyun.sd.cn">名片页</a>
+        <a href="#home">回到顶部</a>
+      </nav>
     </div>
   </footer>
 
-  <!-- ========== 价格弹窗（可滑动） ========== -->
-  <div class="modal-overlay" id="priceModal" aria-hidden="true">
-    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-      <button class="modal-close" id="closeModalBtn" aria-label="关闭弹窗">&times;</button>
-      <div class="modal-title" id="modalTitle">咨询价格</div>
-      
-      <div class="slider-wrapper" id="sliderWrapper">
-        <div class="slider-inner" id="sliderInner">
-          <!-- 第一页：企业微信二维码 -->
-          <div class="slider-slide">
-            <img class="slider-img" src="./enterprise-wechat-qr.jpg" alt="企业微信二维码" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22200%22 height=%22200%22><rect fill=%22%23f1f5f9%22 width=%22200%22 height=%22200%22 rx=%2212%22/><text x=%22100%22 y=%22100%22 text-anchor=%22middle%22 dy=%22.35em%22 font-size=%2214%22 fill=%22%2364748b%22>企业微信二维码</text></svg>'">
-            <span class="slider-label">扫描添加企业微信</span>
-            <!-- 新增提示文字 -->
-            <div class="slide-tip">💡 点击向右箭头查看价格表~</div>
+  <!-- ============================ 价格弹窗 ============================ -->
+  <div class="modal" id="priceModal" hidden>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="priceTitle" tabindex="-1">
+      <button class="modal__close" type="button" id="closeModalBtn" aria-label="关闭价格弹窗">&times;</button>
+      <h2 class="modal__title" id="priceTitle">咨询价格</h2>
+      <p class="modal__sub">扫码添加企业微信，或查看服务价目表</p>
+
+      <div class="slider" id="slider">
+        <div class="slider__track" id="sliderTrack">
+          <div class="slider__slide">
+            <div class="thumb">
+              <img src="./enterprise-wechat-qr.jpg" alt="企业微信二维码" width="544" height="552" loading="lazy" decoding="async">
+            </div>
+            <span class="slider__label">扫描添加企业微信</span>
+            <span class="slider__hint" aria-hidden="true">滑动或点击箭头查看价目表 →</span>
           </div>
-          <!-- 第二页：价目表（可点击全屏查看） -->
-          <div class="slider-slide">
-            <img class="slider-img clickable" src="./price-list.jpg" alt="价目表" id="priceListImg" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22200%22 height=%22200%22><rect fill=%22%23f1f5f9%22 width=%22200%22 height=%22200%22 rx=%2212%22/><text x=%22100%22 y=%22100%22 text-anchor=%22middle%22 dy=%22.35em%22 font-size=%2214%22 fill=%22%2364748b%22>价目表图片</text></svg>'">
-            <span class="slider-label">服务价目表</span>
-            <span class="click-hint">（点击图片查看大图）</span>
+
+          <div class="slider__slide">
+            <button type="button" class="thumb" id="priceListBtn" aria-label="查看价目表大图">
+              <img src="./price-list.jpg" alt="重装系统服务价目表：系统安装与激活、可选业务价格" width="1600" height="1326" loading="lazy" decoding="async">
+            </button>
+            <span class="slider__label">服务价目表</span>
+            <span class="slider__hint">点击图片查看大图</span>
           </div>
         </div>
-        <!-- 左右箭头 -->
-        <div class="slider-arrow slider-arrow-left" id="slideLeftBtn">&lt;</div>
-        <div class="slider-arrow slider-arrow-right" id="slideRightBtn">&gt;</div>
+
+        <button type="button" class="slider__nav slider__nav--prev" id="slidePrev" aria-label="上一页">&lsaquo;</button>
+        <button type="button" class="slider__nav slider__nav--next" id="slideNext" aria-label="下一页">&rsaquo;</button>
       </div>
-      <!-- 圆点指示器 -->
-      <div class="slider-dots" id="sliderDots">
-        <span class="dot active" data-index="0"></span>
-        <span class="dot" data-index="1"></span>
+
+      <div class="slider__dots" id="sliderDots">
+        <button type="button" aria-current="true" aria-label="第 1 页：企业微信"></button>
+        <button type="button" aria-current="false" aria-label="第 2 页：价目表"></button>
       </div>
     </div>
   </div>
 
-  <!-- ========== 全屏图片灯箱 ========== -->
-  <div class="lightbox-overlay" id="lightbox" aria-hidden="true">
-    <button class="lightbox-close" id="lightboxClose" aria-label="关闭大图">&times;</button>
-    <img class="lightbox-img" id="lightboxImg" src="" alt="价目表大图">
+  <!-- ============================ 图片灯箱 ============================ -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox__close" type="button" id="lightboxClose" aria-label="关闭大图">&times;</button>
+    <img id="lightboxImg" src="./price-list.jpg" alt="重装系统服务价目表大图" decoding="async">
   </div>
 
   <script>
-    (function() {
-      // ========== 粒子动画（稀疏、连线保留） ==========
-      const canvas = document.getElementById('particleCanvas');
-      const ctx = canvas.getContext('2d');
-      let w, h;
-      const particles = [];
-      const particleCount = 35;
+    (function () {
+      'use strict';
 
-      const colors = [
-        'rgba(220, 38, 38, 0.35)',
-        'rgba(30, 58, 138, 0.35)',
-        'rgba(59, 130, 246, 0.3)',
-        'rgba(255, 255, 255, 0.3)',
-      ];
+      var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-      function resize() {
-        w = canvas.width = window.innerWidth;
-        h = canvas.height = window.innerHeight;
-      }
+      /* ---------------------------------------------------------
+         1. 粒子动画：高分屏适配 + 页面隐藏时暂停 + 尊重「减少动效」
+         --------------------------------------------------------- */
+      (function particles() {
+        var canvas = document.getElementById('particleCanvas');
+        if (!canvas || reduceMotion) return;
 
-      function createParticle() {
-        return {
-          x: Math.random() * w,
-          y: Math.random() * h,
-          r: Math.random() * 2.2 + 1.2,
-          color: colors[Math.floor(Math.random() * colors.length)],
-          vx: (Math.random() - 0.5) * 0.35,
-          vy: (Math.random() - 0.5) * 0.35,
-          opacity: Math.random() * 0.4 + 0.2,
-          fadeSpeed: (Math.random() - 0.5) * 0.008,
-        };
-      }
+        var ctx = canvas.getContext('2d');
+        if (!ctx) return;
 
-      function initParticles() {
-        particles.length = 0;
-        for (let i = 0; i < particleCount; i++) {
-          particles.push(createParticle());
-        }
-      }
+        var COLORS = [
+          [220, 38, 38],
+          [30, 58, 138],
+          [59, 130, 246],
+          [255, 255, 255]
+        ];
+        var LINK_DIST = 110;
+        var particles = [];
+        var width = 0, height = 0, dpr = 1, rafId = 0, running = false;
 
-      function updateParticles() {
-        for (let p of particles) {
-          p.x += p.vx;
-          p.y += p.vy;
-          if (p.x < 0 || p.x > w) p.vx *= -1;
-          if (p.y < 0 || p.y > h) p.vy *= -1;
-          p.opacity += p.fadeSpeed;
-          if (p.opacity >= 0.55 || p.opacity <= 0.1) p.fadeSpeed *= -1;
-        }
-      }
-
-      function drawParticles() {
-        ctx.clearRect(0, 0, w, h);
-        for (let p of particles) {
-          ctx.beginPath();
-          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-          ctx.fillStyle = p.color.replace(/[\d.]+\)$/, p.opacity + ')');
-          ctx.fill();
+        function particleTotal() {
+          var n = Math.round(window.innerWidth / 46);
+          return Math.max(14, Math.min(34, n));
         }
 
-        for (let i = 0; i < particles.length; i++) {
-          for (let j = i + 1; j < particles.length; j++) {
-            const dx = particles[i].x - particles[j].x;
-            const dy = particles[i].y - particles[j].y;
-            const dist = Math.sqrt(dx * dx + dy * dy);
-            if (dist < 110) {
-              ctx.beginPath();
-              ctx.moveTo(particles[i].x, particles[i].y);
-              ctx.lineTo(particles[j].x, particles[j].y);
-              const lineOpacity = (1 - dist / 110) * 0.08;
-              ctx.strokeStyle = `rgba(255, 255, 255, ${lineOpacity})`;
-              ctx.lineWidth = 0.5;
-              ctx.stroke();
+        function makeParticle() {
+          var c = COLORS[Math.floor(Math.random() * COLORS.length)];
+          return {
+            x: Math.random() * width,
+            y: Math.random() * height,
+            r: Math.random() * 1.8 + 1,
+            c: c[0] + ',' + c[1] + ',' + c[2],
+            vx: (Math.random() - 0.5) * 0.32,
+            vy: (Math.random() - 0.5) * 0.32,
+            alpha: Math.random() * 0.35 + 0.2,
+            step: (Math.random() - 0.5) * 0.006
+          };
+        }
+
+        function resize() {
+          dpr = Math.min(window.devicePixelRatio || 1, 2);
+          width = window.innerWidth;
+          height = window.innerHeight;
+          canvas.width = Math.round(width * dpr);
+          canvas.height = Math.round(height * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+          particles = [];
+          var total = particleTotal();
+          for (var i = 0; i < total; i++) particles.push(makeParticle());
+        }
+
+        function frame() {
+          ctx.clearRect(0, 0, width, height);
+
+          for (var i = 0; i < particles.length; i++) {
+            var p = particles[i];
+            p.x += p.vx;
+            p.y += p.vy;
+            if (p.x < 0 || p.x > width) p.vx *= -1;
+            if (p.y < 0 || p.y > height) p.vy *= -1;
+            p.alpha += p.step;
+            if (p.alpha >= 0.55 || p.alpha <= 0.1) p.step *= -1;
+
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+            ctx.fillStyle = 'rgba(' + p.c + ',' + p.alpha.toFixed(3) + ')';
+            ctx.fill();
+          }
+
+          for (var a = 0; a < particles.length; a++) {
+            for (var b = a + 1; b < particles.length; b++) {
+              var dx = particles[a].x - particles[b].x;
+              var dy = particles[a].y - particles[b].y;
+              var dist = Math.sqrt(dx * dx + dy * dy);
+              if (dist < LINK_DIST) {
+                ctx.beginPath();
+                ctx.moveTo(particles[a].x, particles[a].y);
+                ctx.lineTo(particles[b].x, particles[b].y);
+                ctx.strokeStyle = 'rgba(255,255,255,' + ((1 - dist / LINK_DIST) * 0.07).toFixed(3) + ')';
+                ctx.lineWidth = 0.6;
+                ctx.stroke();
+              }
             }
           }
+
+          rafId = window.requestAnimationFrame(frame);
+        }
+
+        function start() {
+          if (running || document.hidden) return;
+          running = true;
+          rafId = window.requestAnimationFrame(frame);
+        }
+
+        function stop() {
+          running = false;
+          window.cancelAnimationFrame(rafId);
+        }
+
+        resize();
+        start();
+
+        var resizeTimer = 0;
+        window.addEventListener('resize', function () {
+          window.clearTimeout(resizeTimer);
+          resizeTimer = window.setTimeout(resize, 200);
+        });
+
+        document.addEventListener('visibilitychange', function () {
+          if (document.hidden) stop();
+          else start();
+        });
+      })();
+
+      /* ---------------------------------------------------------
+         2. 英雄区幻灯片
+         --------------------------------------------------------- */
+      (function heroSlideshow() {
+        var root = document.getElementById('slideshow');
+        var dotBox = document.getElementById('slideDots');
+        if (!root || !dotBox) return;
+
+        var slides = Array.prototype.slice.call(root.querySelectorAll('img'));
+        var dots = Array.prototype.slice.call(dotBox.querySelectorAll('button'));
+        if (!slides.length) return;
+
+        var current = 0;
+        var timer = 0;
+        var paused = false;
+        var INTERVAL = 5200;
+
+        function render(index) {
+          current = (index + slides.length) % slides.length;
+          slides.forEach(function (slide, i) {
+            slide.classList.toggle('is-active', i === current);
+          });
+          dots.forEach(function (dot, i) {
+            dot.setAttribute('aria-current', i === current ? 'true' : 'false');
+          });
+        }
+
+        function play() {
+          stop();
+          if (paused || reduceMotion || document.hidden || slides.length < 2) return;
+          timer = window.setInterval(function () { render(current + 1); }, INTERVAL);
+        }
+
+        function stop() {
+          window.clearInterval(timer);
+          timer = 0;
+        }
+
+        dots.forEach(function (dot, i) {
+          dot.addEventListener('click', function () {
+            render(i);
+            play();
+          });
+        });
+
+        root.addEventListener('pointerenter', function () { paused = true; stop(); });
+        root.addEventListener('pointerleave', function () { paused = false; play(); });
+        dotBox.addEventListener('focusin', function () { paused = true; stop(); });
+        dotBox.addEventListener('focusout', function () { paused = false; play(); });
+
+        document.addEventListener('visibilitychange', function () {
+          if (document.hidden) stop();
+          else play();
+        });
+
+        render(0);
+        play();
+      })();
+
+      /* ---------------------------------------------------------
+         3. 移动端菜单
+         --------------------------------------------------------- */
+      (function mobileNav() {
+        var toggle = document.getElementById('navToggle');
+        var menu = document.getElementById('navMenu');
+        if (!toggle || !menu) return;
+
+        function setOpen(open) {
+          toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+          toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+          menu.classList.toggle('is-open', open);
+        }
+
+        toggle.addEventListener('click', function () {
+          setOpen(toggle.getAttribute('aria-expanded') !== 'true');
+        });
+
+        menu.addEventListener('click', function (event) {
+          if (event.target.closest('a')) setOpen(false);
+        });
+
+        document.addEventListener('keydown', function (event) {
+          if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+            setOpen(false);
+            toggle.focus();
+          }
+        });
+
+        document.addEventListener('click', function (event) {
+          if (!menu.classList.contains('is-open')) return;
+          if (menu.contains(event.target) || toggle.contains(event.target)) return;
+          setOpen(false);
+        });
+
+        var desktop = window.matchMedia('(min-width: 781px)');
+        var onChange = function (event) { if (event.matches) setOpen(false); };
+        if (desktop.addEventListener) desktop.addEventListener('change', onChange);
+        else if (desktop.addListener) desktop.addListener(onChange);
+      })();
+
+      /* ---------------------------------------------------------
+         4. 通用弹层工具：滚动锁定 / 焦点管理
+         --------------------------------------------------------- */
+      var activeLayer = null;
+
+      function lockScroll() {
+        // 锁滚动时补上与滚动条等宽的右侧内边距，避免页面横向跳动
+        var scrollbar = window.innerWidth - document.documentElement.clientWidth;
+        if (scrollbar > 0) document.body.style.paddingRight = scrollbar + 'px';
+        document.documentElement.style.overflow = 'hidden';
+      }
+      function unlockScroll() {
+        if (activeLayer) return;
+        document.documentElement.style.overflow = '';
+        document.body.style.paddingRight = '';
+      }
+
+      function trapFocus(container, event) {
+        if (event.key !== 'Tab') return;
+        var nodes = container.querySelectorAll(
+          'a[href], button:not([disabled]), input, select, textarea, [tabindex]:not([tabindex="-1"])'
+        );
+        var list = Array.prototype.filter.call(nodes, function (node) {
+          return node.getClientRects().length > 0 && !node.disabled;
+        });
+        if (!list.length) return;
+        var first = list[0];
+        var last = list[list.length - 1];
+        if (event.shiftKey && document.activeElement === first) {
+          event.preventDefault();
+          last.focus();
+        } else if (!event.shiftKey && document.activeElement === last) {
+          event.preventDefault();
+          first.focus();
         }
       }
 
-      function animateParticles() {
-        updateParticles();
-        drawParticles();
-        requestAnimationFrame(animateParticles);
-      }
+      /* ---------------------------------------------------------
+         5. 价格弹窗（双页滑动）
+         --------------------------------------------------------- */
+      (function priceModal() {
+        var modal = document.getElementById('priceModal');
+        var dialog = modal && modal.querySelector('.modal__dialog');
+        if (!modal || !dialog) return;
 
-      resize();
-      initParticles();
-      animateParticles();
-      window.addEventListener('resize', () => { resize(); initParticles(); });
+        var triggers = [
+          document.getElementById('priceBtn'),
+          document.getElementById('priceBtnAlt')
+        ].filter(Boolean);
 
-      // ========== 幻灯片播放 ==========
-      const slides = document.querySelectorAll('#slideshow img');
-      const dots = document.querySelectorAll('#slideDots .slide-dot');
-      let currentSlide = 0;
-      const totalSlides = slides.length;
+        var closeBtn = document.getElementById('closeModalBtn');
+        var track = document.getElementById('sliderTrack');
+        var slider = document.getElementById('slider');
+        var dots = Array.prototype.slice.call(document.querySelectorAll('#sliderDots button'));
+        var prev = document.getElementById('slidePrev');
+        var next = document.getElementById('slideNext');
+        var pastFocus = null;
+        var index = 0;
+        var total = dots.length || 2;
 
-      function showSlide(index) {
-        slides.forEach(s => s.classList.remove('active'));
-        dots.forEach(d => d.classList.remove('active'));
-        slides[index].classList.add('active');
-        dots[index].classList.add('active');
-      }
-
-      function nextSlide() {
-        currentSlide = (currentSlide + 1) % totalSlides;
-        showSlide(currentSlide);
-      }
-
-      let slideInterval = setInterval(nextSlide, 3000);
-      dots.forEach(dot => {
-        dot.addEventListener('click', function() {
-          const index = parseInt(this.getAttribute('data-index'));
-          currentSlide = index;
-          showSlide(index);
-          clearInterval(slideInterval);
-          slideInterval = setInterval(nextSlide, 3000);
-        });
-      });
-
-      // ========== 移动端菜单 ==========
-      const toggle = document.getElementById('mobileToggle');
-      const navLinks = document.getElementById('navLinks');
-      if (toggle && navLinks) {
-        toggle.addEventListener('click', () => navLinks.classList.toggle('active'));
-        navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => navLinks.classList.remove('active')));
-      }
-
-      // ========== 价格弹窗（滑动功能） ==========
-      const priceBtn = document.getElementById('priceBtn');
-      const modal = document.getElementById('priceModal');
-      const closeBtn = document.getElementById('closeModalBtn');
-      const sliderInner = document.getElementById('sliderInner');
-      const sliderWrapper = document.getElementById('sliderWrapper');
-      const sliderDots = document.querySelectorAll('#sliderDots .dot');
-      const leftBtn = document.getElementById('slideLeftBtn');
-      const rightBtn = document.getElementById('slideRightBtn');
-      let currentPriceSlide = 0;
-      const totalPriceSlides = 2;
-
-      function goToPriceSlide(index) {
-        if (index < 0) index = 0;
-        if (index >= totalPriceSlides) index = totalPriceSlides - 1;
-        currentPriceSlide = index;
-        sliderInner.style.transform = `translateX(-${index * 50}%)`;
-        sliderDots.forEach((dot, i) => dot.classList.toggle('active', i === index));
-      }
-
-      leftBtn.addEventListener('click', () => goToPriceSlide(currentPriceSlide - 1));
-      rightBtn.addEventListener('click', () => goToPriceSlide(currentPriceSlide + 1));
-      sliderDots.forEach(dot => {
-        dot.addEventListener('click', function() {
-          const idx = parseInt(this.getAttribute('data-index'));
-          goToPriceSlide(idx);
-        });
-      });
-
-      // 触摸滑动支持
-      let touchStartX = 0;
-      let touchEndX = 0;
-      sliderWrapper.addEventListener('touchstart', (e) => {
-        touchStartX = e.changedTouches[0].screenX;
-      }, { passive: true });
-      sliderWrapper.addEventListener('touchend', (e) => {
-        touchEndX = e.changedTouches[0].screenX;
-        handleSwipe();
-      });
-      function handleSwipe() {
-        const diff = touchStartX - touchEndX;
-        if (Math.abs(diff) > 50) {
-          if (diff > 0) goToPriceSlide(currentPriceSlide + 1);
-          else goToPriceSlide(currentPriceSlide - 1);
+        function goTo(i) {
+          index = Math.max(0, Math.min(total - 1, i));
+          track.style.transform = 'translateX(-' + (index * 50) + '%)';
+          dots.forEach(function (dot, n) {
+            dot.setAttribute('aria-current', n === index ? 'true' : 'false');
+          });
+          prev.disabled = index === 0;
+          next.disabled = index === total - 1;
         }
-      }
 
-      function openModal() {
-        modal.classList.add('active');
-        modal.setAttribute('aria-hidden', 'false');
-        goToPriceSlide(0);
-        closeBtn.focus();
-      }
-      function closeModal() {
-        modal.classList.remove('active');
-        modal.setAttribute('aria-hidden', 'true');
-      }
-      priceBtn.addEventListener('click', e => { e.preventDefault(); openModal(); });
-      closeBtn.addEventListener('click', closeModal);
-      modal.addEventListener('click', e => { if(e.target === modal) closeModal(); });
-      document.addEventListener('keydown', e => { if(e.key === 'Escape' && modal.classList.contains('active')) closeModal(); });
+        function open() {
+          pastFocus = document.activeElement;
+          modal.hidden = false;
+          activeLayer = 'price';
+          lockScroll();
+          goTo(0);
+          closeBtn.focus();
+        }
 
-      // ========== 全屏图片灯箱 ==========
-      const lightbox = document.getElementById('lightbox');
-      const lightboxImg = document.getElementById('lightboxImg');
-      const lightboxClose = document.getElementById('lightboxClose');
-      const priceListImg = document.getElementById('priceListImg');
+        function close() {
+          modal.hidden = true;
+          activeLayer = null;
+          unlockScroll();
+          if (pastFocus && pastFocus.focus) pastFocus.focus();
+        }
 
-      function openLightbox() {
-        lightboxImg.src = './price-list.jpg';
-        lightbox.classList.add('active');
-        lightbox.setAttribute('aria-hidden', 'false');
-      }
-      function closeLightbox() {
-        lightbox.classList.remove('active');
-        lightbox.setAttribute('aria-hidden', 'true');
-      }
+        triggers.forEach(function (btn) { btn.addEventListener('click', open); });
+        closeBtn.addEventListener('click', close);
 
-      priceListImg.addEventListener('click', openLightbox);
-      lightboxClose.addEventListener('click', closeLightbox);
-      lightbox.addEventListener('click', function(e) {
-        if (e.target === lightbox) closeLightbox();
-      });
-      document.addEventListener('keydown', function(e) {
-        if (e.key === 'Escape' && lightbox.classList.contains('active')) closeLightbox();
-      });
+        modal.addEventListener('click', function (event) {
+          if (event.target === modal) close();
+        });
+
+        prev.addEventListener('click', function () { goTo(index - 1); });
+        next.addEventListener('click', function () { goTo(index + 1); });
+        dots.forEach(function (dot, i) {
+          dot.addEventListener('click', function () { goTo(i); });
+        });
+
+        document.addEventListener('keydown', function (event) {
+          if (modal.hidden) return;
+          // 灯箱叠在弹窗之上时，键盘事件交给灯箱处理
+          var box = document.getElementById('lightbox');
+          if (box && !box.hidden) return;
+          if (event.key === 'Escape') { close(); return; }
+          if (event.key === 'ArrowLeft') goTo(index - 1);
+          if (event.key === 'ArrowRight') goTo(index + 1);
+          trapFocus(dialog, event);
+        });
+
+        // 触摸 / 鼠标拖拽翻页
+        var startX = 0, deltaX = 0, dragging = false;
+
+        slider.addEventListener('pointerdown', function (event) {
+          dragging = true;
+          startX = event.clientX;
+          deltaX = 0;
+        });
+
+        slider.addEventListener('pointermove', function (event) {
+          if (!dragging) return;
+          deltaX = event.clientX - startX;
+        });
+
+        function endDrag() {
+          if (!dragging) return;
+          dragging = false;
+          if (Math.abs(deltaX) > 45) goTo(index + (deltaX < 0 ? 1 : -1));
+          deltaX = 0;
+        }
+
+        slider.addEventListener('pointerup', endDrag);
+        slider.addEventListener('pointercancel', endDrag);
+        slider.addEventListener('pointerleave', endDrag);
+
+        goTo(0);
+      })();
+
+      /* ---------------------------------------------------------
+         6. 价目表大图灯箱
+         --------------------------------------------------------- */
+      (function lightbox() {
+        var box = document.getElementById('lightbox');
+        var img = document.getElementById('lightboxImg');
+        var closeBtn = document.getElementById('lightboxClose');
+        var trigger = document.getElementById('priceListBtn');
+        if (!box || !img || !closeBtn || !trigger) return;
+
+        var pastFocus = null;
+
+        function open() {
+          pastFocus = document.activeElement;
+          box.hidden = false;
+          lockScroll();
+          closeBtn.focus();
+        }
+
+        function close() {
+          box.hidden = true;
+          unlockScroll();
+          if (pastFocus && pastFocus.focus) pastFocus.focus();
+        }
+
+        trigger.addEventListener('click', open);
+        closeBtn.addEventListener('click', close);
+
+        box.addEventListener('click', function (event) {
+          if (event.target === box || event.target === img) close();
+        });
+
+        document.addEventListener('keydown', function (event) {
+          if (box.hidden) return;
+          if (event.key === 'Escape') close();
+          trapFocus(box, event);
+        });
+      })();
     })();
   </script>
 </body>
