@@ -3,10 +3,15 @@
 
 # 项目说明与 Wrangler 配置不该被公开访问
 README.md
+card/README.md
 wrangler.jsonc
 wrangler.json
 wrangler.toml
 .assetsignore
+
+# 占位文件
+card/.keep
+.probe-write-tool.txt
 
 # 开发/版本控制残留
 .git/
