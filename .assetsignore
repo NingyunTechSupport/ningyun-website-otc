@@ -13,6 +13,12 @@ wrangler.toml
 card/.keep
 .probe-write-tool.txt
 
+# 不随官网发布：个人名片与历史成员名片
+card/me/
+card/me/**
+card/zhh/
+card/zhh/**
+
 # 开发/版本控制残留
 .git/
 .github/
