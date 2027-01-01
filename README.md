@@ -84,7 +84,7 @@
 
 ```
 Websiteotc/
-├── index.html                # 全站（HTML + CSS + JS + 内联 SVG 图标）
+├── index.html                # 官网首页（HTML + CSS + JS + 内联 SVG 图标）
 ├── 404.html                  # 404 页面（Workers 的 not_found_handling 使用）
 ├── wrangler.jsonc            # Cloudflare Workers 部署配置
 ├── _headers                  # 自定义 HTTP 响应头（安全头）
@@ -96,11 +96,26 @@ Websiteotc/
 ├── hero-bg.jpg               # 英雄区背景纹理
 ├── about-image.jpg           # 关于我们 · 负责人照片
 ├── enterprise-wechat-qr.jpg  # 企业微信二维码（价格弹窗第 1 页）
-└── price-list.jpg            # 服务价目表（价格弹窗第 2 页 + 灯箱大图）
+├── price-list.jpg            # 服务价目表（价格弹窗第 2 页 + 灯箱大图）
+└── card/                     # 名片站（原独立仓库，现已并入）
+    ├── index.html            # 旧入口，自动跳转到 ./ny/
+    ├── ny/                   # 寧雲技术支持名片（index.html + avatar.jpg + wechat-qr.jpg）
+    ├── me/                   # 个人名片（直链访问，不放入官网导航）
+    └── zhh/                  # 之槐旧名片（保留在仓库中，不随官网发布）
 ```
+
+访问路径：
+
+| 页面 | 地址 |
+|------|------|
+| 官网首页 | `https://www.ningyun.sd.cn/` |
+| 技术支持名片 | `https://www.ningyun.sd.cn/card/ny/` |
+| 旧名片入口 | `/card/` → 自动跳转到 `/card/ny/` |
 
 > 标签页图标是内联在 `<head>` 里的 SVG 齿轮，**没有** `favicon.svg` 文件，无需额外上传。
 > `_headers` 和 `.assetsignore` 不会被当作静态资源对外提供，只有 `index.html` / `404.html` / 图片会真正发布出去。
+> 旧的 `card.ningyun.sd.cn` 已通过 Zone 级 Redirect Rule 301 到 `/card/`，旧链接和已印出的二维码继续有效。
+> `card/me/` 可通过 `https://www.ningyun.sd.cn/card/me/` 直链访问，但不会出现在官网导航中，且带 `noindex`；`card/zhh/` 已写入 `.assetsignore`，不会出现在线上官网。
 
 ---
 
@@ -164,7 +179,7 @@ npx serve .
 | 内容 | 当前值 | 出现位置 |
 |------|--------|----------|
 | 邮箱 | `nypub1916@ningyun.top` | 联系区、JSON-LD |
-| 名片页 | `https://card.ningyun.sd.cn` | 联系区按钮、页脚 |
+| 名片页 | `./card/ny/`（原 `card.ningyun.sd.cn`） | 联系区按钮、页脚 |
 | GitHub | `https://github.com/NingyunTechSupport` | 页脚、JSON-LD |
 | 官网域名 | `https://ningyun.icu/` | `canonical`、`og:url`、`og:image`、JSON-LD |
 
@@ -218,18 +233,74 @@ npx wrangler versions list # 查看历史版本
 
 > 注意端口：Pages 的 `wrangler pages dev` 是 `8788`，Workers 的 `wrangler dev` 是 `8787`。
 
-### 域名切换顺序（重要，只有这一步会短暂影响线上）
+### 自定义域名怎么搬（重要，只有这一步会短暂影响线上）
 
-同一个主机名不能同时挂在 Pages 和 Worker 上，所以顺序必须是「先上后下」：
+先说清楚一件事：**域名是绑在 Cloudflare 项目上的，不是绑在仓库上的**。往仓库推代码不会让域名自动跟过来，
+而且同一个主机名**不能同时**挂在 Pages 和 Worker 上，所以必须手动摘一次、挂一次。
 
-1. 先把 Worker 部署好，用 `*.workers.dev` 地址完整验一遍（首页、价目弹窗、图片、404）。
-2. Pages → 你的项目 → **Custom domains** → 删除 `ningyun.icu`（以及 `www`，如果有）。
-3. Workers → 你的 Worker → **Settings → Domains & Routes → Add custom domain** → 填入 `ningyun.icu`。
-4. 等证书/路由生效（同 zone 内通常几十秒），打开首页逐项复查。
-5. 观察几天再删 Pages 项目；期间它的 `*.pages.dev` 地址仍然可用，是最快的回滚手段。
+#### 0. 先确认前提：域名的 NS 必须在 Cloudflare
 
-> 想完全零切换窗口，可以先用 `wrangler deploy` 配一条 `new.ningyun.icu` 的 custom domain 做灰度，
-> 验证完再按上面 2–3 步换主域名。Cloudflare 要求域名 NS 在本账号下，Worker 不支持站外 NS 的域名（Pages 支持）。
+Workers 的自定义域**只支持本账号下托管的 zone**（Pages 支持外部 DNS 用 CNAME 接入）。自查：
+
+```bash
+nslookup -type=ns ningyun.icu
+```
+
+- 返回 `xxx.ns.cloudflare.com` → 正常，继续往下走。
+- 返回的是别家的 NS（阿里云 / DNSPod / 万网…）→ 必须先把域名 NS 改到 Cloudflare，
+  否则 Worker 添加自定义域会直接失败。这一步要改 NS、等解析生效（几十分钟到几小时），需要提前做。
+
+#### 1. 切换步骤
+
+1. Worker 先部署好，用 `*.workers.dev` 地址完整验一遍（首页、价目弹窗、图片、404）。
+2. 挑一个低峰时段。Pages → 项目 → **Custom domains** → 点 `ningyun.icu` 右侧的 **Remove**。
+   此刻起该域名会失效（404 / 522），**紧接着做下一步**。
+3. Workers → Worker → **Settings → Domains & Routes → Add → Custom domain** → 填 `ningyun.icu` → 添加。
+   Cloudflare 会自动创建 DNS 记录并复用/签发证书，通常 30 秒到 2 分钟。
+4. 打开首页逐项复查（重点看 HTTPS 是否正常、图片是否都加载）。
+
+整个窗口一般 **1–3 分钟**。想更稳，可以提前给 Worker 加一条 `new.ningyun.icu` 的自定义域做灰度，
+验证通过后再换主域名——主域名那 1–3 分钟省不掉，但风险已经降到几乎为零。
+
+#### 2. `www` 怎么办
+
+如果还在用 `www.ningyun.icu`，它也要搬，但**不要指望 `_redirects`**——官方明确不支持域名级跳转
+（见 [Redirects 文档](https://developers.cloudflare.com/workers/static-assets/redirects/) 里的 "Domain-level redirects ❌"）。
+正确做法是在 **zone 级别**配一条 Redirect Rule：
+
+1. Workers → Worker → Domains & Routes → 把 `www.ningyun.icu` 也加到这个 Worker 上。
+2. Cloudflare 控制台 → 你的域名 `ningyun.icu` → **Rules → Redirect Rules → Create rule**
+   - 匹配：`Hostname equals www.ningyun.icu`
+   - 跳转：`https://ningyun.icu/${path}`，**301**，勾选保留查询字符串
+3. 这样 www 会直接 301 到主域，不经过 Worker，也不占额外请求。
+
+> Redirect Rules 在 Worker 之前执行，所以哪怕 www 也挂在这个 Worker 上，请求会被规则先拦下。
+
+#### 3. 搬完之后的收尾
+
+- **证书**：同 zone 内 Universal SSL 已覆盖，Worker 自定义域会自动配上，不用手动上传证书。
+- **回滚**：Worker 侧删除自定义域 → Pages 加回同一个域名，几十秒恢复；或者 Rollback Worker 版本（域名不用动）。
+- **Pages 项目先别删**，留一周。`*.pages.dev` 地址是最快的兜底。
+- **`*.pages.dev` 别被搜索引擎收录**：`_headers` 里已经加了 `X-Robots-Tag: noindex`（Header 规则支持按主机名匹配）。
+- **别动其他记录**：MX、TXT 完全不受本次迁移影响。`card.ningyun.sd.cn` 原本是独立仓库，现已并入本仓库的 `/card/`，
+  旧子域用 Zone 级 Redirect Rule 301 过去（见下节）。
+
+#### 4. 旧的 `card.ningyun.sd.cn` 怎么收尾
+
+名片站已并入 `/card/`，子域不再单独托管。保留旧地址访问能力的做法：
+
+1. Workers → 该 Worker → Domains & Routes → 移除 `card.ningyun.sd.cn`（如果之前挂过）。
+2. 在 `ningyun.sd.cn` 的 DNS 里补一条**代理状态**的占位记录（例如 AAAA 指向 `100::`），
+   否则那个主机名不会被解析到 Cloudflare，规则也就没机会执行。
+3. Zone → **Rules → Redirect Rules → Create rule**：
+   - 匹配：`http.host eq "card.ningyun.sd.cn"`
+   - 类型：Dynamic redirect
+   - 目标表达式：`concat("https://www.ningyun.sd.cn/card", http.request.uri.path)`
+   - 状态码：**301**，勾选保留查询字符串
+
+这样 `card.ningyun.sd.cn/ny/` 会自动跳到 `/card/ny/`，已经印在名片或二维码上的旧链接继续可用。
+
+> 不用 `_redirects` 做这件事——官方明确不支持域名级跳转（[文档](https://developers.cloudflare.com/workers/static-assets/redirects/)）。
 
 ### 其他静态托管
 
@@ -263,14 +334,16 @@ GitHub Pages、Vercel、Netlify、对象存储 + CDN 都可以，纯静态无后
 - `*.pages.dev` 域名（换成 `*.workers.dev`，可在 dashboard 自定义子域）。
 - Early Hints 需要手动配置（Workers 侧要靠 zone 设置 + Worker 返回 `Link` 头，Pages 是开箱即用）。
 - 分支预览的域名控制不如 Pages 灵活（Workers 用 `<分支名>.<你的域名>`，需要开 wildcard）。
+- **站外 NS 的域名无法使用**：Workers 自定义域只认本账号托管的 zone，Pages 当年允许在别家 DNS 上挂个 CNAME 接进来。
 
-对本站来说这几项都不影响实际使用。
+对本站来说前几项都不影响实际使用，最后一项要看你的域名 NS 在哪——迁移前务必先自查（见上文「0. 先确认前提」）。
 
 ### 参考
 
 - [从 Pages 迁移到 Workers（官方指南）](https://developers.cloudflare.com/workers/static-assets/migration-guides/migrate-from-pages/)
 - [Workers 静态资源配置](https://developers.cloudflare.com/workers/static-assets/binding/)
 - [自定义响应头 `_headers`](https://developers.cloudflare.com/workers/static-assets/headers/)
+- [跳转 `_redirects`（注意不支持域名级跳转）](https://developers.cloudflare.com/workers/static-assets/redirects/)
 - [Workers 对比 Pages 功能矩阵](https://developers.cloudflare.com/workers/static-assets/compatibility-matrix/)
 
 ---
@@ -340,7 +413,7 @@ GitHub Pages、Vercel、Netlify、对象存储 + CDN 都可以，纯静态无后
 - 📧 邮箱：`nypub1916@ningyun.top`
 - 🐧 QQ：`3665881428`
 - 🌐 官网：`https://ningyun.icu`
-- 📇 名片页：`https://card.ningyun.sd.cn`
+- 📇 名片页：`https://www.ningyun.sd.cn/card/ny/`
 - 📁 GitHub：[NingyunTechSupport](https://github.com/NingyunTechSupport)
 
 ---
